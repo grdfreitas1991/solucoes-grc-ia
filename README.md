@@ -6,7 +6,7 @@ Olá! Sou Gustavo Roberto de Freitas. Lidero a 2ª linha de defesa de um banco, 
 
 Este repositório é uma vitrine. Ele mostra o método que uso e as soluções que desenvolvi de forma independente. **O código não é público.**
 
-**Nesta página:** [Plano Diretor](#em-destaque-plano-diretor-de-riscos-operacionais-e-controles-internos) · [Soluções](#visão-geral) · [No que eu me destaco](#no-que-eu-me-destaco) · [Como eu construo](#como-eu-construo) · [Contato](#contato)
+**Nesta página:** [Plano Diretor](#em-destaque-plano-diretor-de-riscos-operacionais-e-controles-internos) · [Testes de intrusão](#programa-de-testes-de-intrusão) · [Continuidade](#sistema-de-gestão-de-continuidade-de-negócios) · [Soluções](#visão-geral) · [No que eu me destaco](#no-que-eu-me-destaco) · [Como eu construo](#como-eu-construo) · [Contato](#contato)
 
 ---
 
@@ -47,6 +47,39 @@ Cada pilar do plano nasce ligado a quem o exige e ao padrão que o sustenta. Ass
 - **Padrões internacionais:** COSO (controles internos e gestão de riscos corporativos), ISO 31000, ISO 22301, COBIT e os princípios do Comitê de Basileia para dados e reporte de riscos.
 
 > O radar, a escada e o painel de cobertura são ilustrações conceituais; os valores do radar são fictícios. O diagnóstico, as notas e os documentos reais são confidenciais e não estão neste repositório.
+
+---
+
+## Outras frentes que estruturei
+
+### Programa de testes de intrusão
+
+Idealizei e conduzi o programa de testes de intrusão independentes de um banco. A execução técnica ficou com consultorias especializadas, contratadas para isso. A minha parte foi o que vem antes e depois do teste: decidir o que testar e por quê, e garantir que o resultado virasse correção.
+
+| Etapa | O que ficou comigo |
+| --- | --- |
+| **Estratégia** | Definição dos objetivos do programa a partir dos riscos do negócio e das exigências regulatórias, e não de uma lista padrão de testes. |
+| **Escopo** | Desenho das frentes: ambiente físico, redes e segmentação, sistemas internos e terceiros. |
+| **Organização** | Seleção e contratação das consultorias, regras de engajamento, janelas de teste e alinhamento com as áreas envolvidas. |
+| **Avaliação** | Leitura crítica dos relatórios e tradução de cada achado técnico em risco e em controle. |
+| **Direcionamento** | Priorização das correções, definição de responsáveis e prazos, reteste e reporte à gestão. |
+
+O que eu levo dessa experiência: um teste de intrusão só gera valor quando alguém conecta o achado ao risco e acompanha a correção até o fim. É esse elo que eu construo.
+
+**Reguladores e referências:** Banco Central (segurança cibernética), OWASP, MITRE ATT&CK, CIS Controls, NIST e ISO 27001.
+
+### Sistema de gestão de continuidade de negócios
+
+Criei o sistema de gestão de continuidade de negócios: o conjunto de método, instrumentos e rotina que mantém o plano de continuidade vivo, testado e com evidência.
+
+- **Análise de impacto (BIA):** base relacional que liga processos, sistemas e fornecedores, para mostrar quais áreas dependem do mesmo recurso.
+- **Estratégia e planos:** prioridades e tempos de recuperação definidos a partir do impacto, com um plano de continuidade simples de manter.
+- **Testes com evidência:** roteiro e registro padronizados para testes de mesa e para a virada de recuperação de desastres.
+- **Governança:** papéis, calendário de revisão e reporte, para que a continuidade não dependa de uma pessoa.
+
+**Reguladores e referências:** Banco Central e Conselho Monetário Nacional (continuidade de negócios), ISO 22301.
+
+> Por confidencialidade, esta página não traz resultados, achados, nomes de fornecedores nem dados de nenhuma instituição.
 
 ---
 
