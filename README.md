@@ -68,7 +68,10 @@ A execução técnica fica com consultorias especializadas, contratadas para iss
 | **Escopo** | Desenho das cinco esferas, entre elas redes e segmentação, sistemas internos, perfil de terceiros e a dinâmica física. |
 | **Organização** | Seleção e contratação das consultorias, regras de engajamento, janelas de teste e alinhamento com as áreas envolvidas. |
 | **Avaliação** | Leitura crítica dos relatórios e tradução de cada achado técnico em risco e em controle. |
-| **Direcionamento** | Priorização das correções, definição de responsáveis e prazos, reteste e reporte à gestão. |
+| **Direcionamento** | Priorização das correções, definição de responsáveis e prazos e reteste. |
+| **Reporte executivo** | Apresentação dos resultados ao Comitê de Riscos e à Diretoria Executiva. |
+
+**Do técnico ao executivo.** Sou eu quem apresenta os resultados ao Comitê de Riscos e à Diretoria Executiva. Para isso, traduzo a linguagem técnica dos relatórios em linguagem de negócio: o que pode acontecer, quanto isso importa para o banco e qual decisão é necessária. O executivo não precisa entender a vulnerabilidade para decidir sobre o risco.
 
 O que eu levo dessa experiência: um teste de intrusão só gera valor quando alguém conecta o achado ao risco e acompanha a correção até o fim. É esse elo que eu construo.
 
