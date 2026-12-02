@@ -1,16 +1,51 @@
 ![Gustavo Roberto de Freitas](docs/banner.svg)
 
-# Soluções de GRC com IA e automação
+# Riscos, controles e conformidade, com método e com IA
 
-Olá! Sou Gustavo Roberto de Freitas. Lidero a 2ª linha de defesa de um banco, sou Encarregado de Dados (DPO) e construo soluções de IA e automação para riscos, controles e conformidade.
+Olá! Sou Gustavo Roberto de Freitas. Lidero a 2ª linha de defesa de um banco, sou Encarregado de Dados (DPO) e faço duas coisas bem: **coloco áreas de riscos e controles de pé com um plano diretor** e **construo soluções de IA e automação** para sustentar esse plano.
 
-Este repositório é uma vitrine. Ele apresenta as soluções que desenvolvi de forma independente, o problema que cada uma resolve e o valor que entrega ao negócio. **O código não é público.**
+Este repositório é uma vitrine. Ele mostra o método que uso e as soluções que desenvolvi de forma independente. **O código não é público.**
 
-- LinkedIn: [linkedin.com/in/gustavo-roberto-de-freitas-32772916a](https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a)
-- E-mail: grdfreit@gmail.com
-- Portfólio interativo: disponível sob pedido
+**Nesta página:** [Plano Diretor](#em-destaque-plano-diretor-de-riscos-operacionais-e-controles-internos) · [Soluções](#visão-geral) · [No que eu me destaco](#no-que-eu-me-destaco) · [Como eu construo](#como-eu-construo) · [Contato](#contato)
+
+---
+
+## Em destaque: Plano Diretor de Riscos Operacionais e Controles Internos
+
+Um plano diretor responde a três perguntas que toda área de riscos e controles precisa responder à diretoria: **onde estamos, aonde queremos chegar e em que ordem vamos chegar lá.** Ele troca iniciativas soltas por um sistema integrado, com meta de maturidade por semestre.
+
+Já passei por esse ciclo três vezes: Segurança da Informação, Privacidade e, hoje em condução, Riscos Operacionais e Controles Internos de um banco.
+
+![Radar de maturidade por pilar: ponto de partida e alvo](docs/plano-diretor-radar.svg)
+
+### Como eu monto o plano
+
+| Passo | O que eu faço | O que sai |
+| --- | --- | --- |
+| **1. Diagnóstico** | Avalio a área em 9 pilares, desdobrados em cerca de 40 capacidades. Cada uma recebe maturidade atual, alvo e criticidade. | Um retrato granular, que o próprio time preenche e reconhece |
+| **2. Priorização** | Calculo a prioridade pelo tamanho da lacuna e pela criticidade, e marco o que é exigência de norma. | A fila do que fazer primeiro, com justificativa |
+| **3. Roteiro** | Distribuo as capacidades em semestres, na ordem das dependências: a fundação vem antes da automação. | Um cronograma com degraus de maturidade por semestre |
+| **4. Kit de execução** | Escrevo o guia de como atingir cada degrau, com modelos de documentos, papéis e governança. | O time sabe o que entregar sem depender de mim |
+| **5. Reporte** | Levo ao comitê o radar com ponto de partida, situação atual e alvo. | A diretoria acompanha a evolução em uma só imagem |
+
+![Escada de maturidade em quatro etapas](docs/plano-diretor-escada.svg)
+
+### O que o plano entrega ao negócio
+
+- **Confiança do regulador e da auditoria:** cada capacidade está ligada à norma que a exige.
+- **Decisão baseada em risco:** a diretoria vê onde está a maior lacuna antes de decidir o investimento.
+- **Eficiência:** processos, riscos e controles passam a falar a mesma língua, com uma taxonomia única.
+- **Resiliência:** continuidade e terceiros entram no mesmo plano, e não em projetos paralelos.
+
+**Referências que uso:** COSO (ICIF e ERM), ISO 31000, COBIT, SOX e Res. CMN 4.557.
+
+> O radar e a escada são ilustrações conceituais, com valores fictícios. O diagnóstico, as notas e os documentos reais são confidenciais e não estão neste repositório.
+
+---
 
 ## Visão geral
+
+Sete soluções que desenvolvi de forma independente. Várias cobrem frentes que um plano diretor exige: mapeamento de riscos, continuidade, acessos e contratos.
 
 | Solução | Para quem | O que resolve |
 | --- | --- | --- |
@@ -154,8 +189,14 @@ Cursos práticos emitidos pela Seconscientizar: Claude do zero, Automação do z
 - IA com governança: nenhum dado sensível é enviado a modelos sem aprovação.
 - Segregação de funções e trilha de auditoria em todas as soluções.
 
+## Contato
+
+Quer montar um plano diretor ou conversar sobre alguma das soluções?
+
+- LinkedIn: [linkedin.com/in/gustavo-roberto-de-freitas-32772916a](https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a)
+- E-mail: grdfreit@gmail.com
+- Portfólio interativo: disponível sob pedido
+
 ## Direitos
 
 Todos os direitos reservados. Os nomes, as telas e as descrições deste repositório são de minha autoria. O código-fonte não está disponível e não pode ser reproduzido.
-
-Quer conversar sobre alguma das soluções? Escreva para grdfreit@gmail.com.
