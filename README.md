@@ -37,9 +37,16 @@ Já passei por esse ciclo três vezes: Segurança da Informação, Privacidade e
 - **Eficiência:** processos, riscos e controles passam a falar a mesma língua, com uma taxonomia única.
 - **Resiliência:** continuidade e terceiros entram no mesmo plano, e não em projetos paralelos.
 
-**Referências que uso:** COSO (ICIF e ERM), ISO 31000, COBIT, SOX e Res. CMN 4.557.
+### Reguladores e padrões atendidos por pilar
 
-> O radar e a escada são ilustrações conceituais, com valores fictícios. O diagnóstico, as notas e os documentos reais são confidenciais e não estão neste repositório.
+Cada pilar do plano nasce ligado a quem o exige e ao padrão que o sustenta. Assim, a mesma entrega responde ao regulador, à auditoria e à boa prática de mercado.
+
+![Painel de cobertura: reguladores e padrões internacionais por pilar](docs/plano-diretor-cobertura.svg)
+
+- **Regulação:** Banco Central e Conselho Monetário Nacional (gestão de riscos, controles internos, continuidade e terceiros) e SOX (controles sobre o reporte financeiro).
+- **Padrões internacionais:** COSO (controles internos e gestão de riscos corporativos), ISO 31000, ISO 22301, COBIT e os princípios do Comitê de Basileia para dados e reporte de riscos.
+
+> O radar, a escada e o painel de cobertura são ilustrações conceituais; os valores do radar são fictícios. O diagnóstico, as notas e os documentos reais são confidenciais e não estão neste repositório.
 
 ---
 
