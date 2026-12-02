@@ -54,12 +54,18 @@ Cada pilar do plano nasce ligado a quem o exige e ao padrão que o sustenta. Ass
 
 ### Programa de testes de intrusão
 
-Idealizei e conduzi o programa de testes de intrusão independentes de um banco. A execução técnica ficou com consultorias especializadas, contratadas para isso. A minha parte foi o que vem antes e depois do teste: decidir o que testar e por quê, e garantir que o resultado virasse correção.
+Há três anos conduzo o programa de testes de intrusão independentes de um banco. Foram três ciclos anuais, cada um com um teste diferente.
 
-| Etapa | O que ficou comigo |
+O programa nasceu e continua na área de **Riscos Cibernéticos, uma célula dentro da Diretoria de Riscos**. Isso faz diferença: quem define e avalia o teste não é quem opera a tecnologia testada, e o resultado chega à gestão com o olhar independente da 2ª linha de defesa.
+
+Trabalho com o modelo mais completo, em **cinco esferas e dinâmicas**, que vai do ambiente digital ao físico. A dinâmica física avalia os controles de prevenção a intrusos e as barreiras físicas, e não só sistemas e redes.
+
+A execução técnica fica com consultorias especializadas, contratadas para isso. A minha parte é o que vem antes e depois do teste: decidir o que testar e por quê, e garantir que o resultado vire correção.
+
+| Etapa | O que fica comigo |
 | --- | --- |
 | **Estratégia** | Definição dos objetivos do programa a partir dos riscos do negócio e das exigências regulatórias, e não de uma lista padrão de testes. |
-| **Escopo** | Desenho das frentes: ambiente físico, redes e segmentação, sistemas internos e terceiros. |
+| **Escopo** | Desenho das cinco esferas, entre elas redes e segmentação, sistemas internos, perfil de terceiros e a dinâmica física. |
 | **Organização** | Seleção e contratação das consultorias, regras de engajamento, janelas de teste e alinhamento com as áreas envolvidas. |
 | **Avaliação** | Leitura crítica dos relatórios e tradução de cada achado técnico em risco e em controle. |
 | **Direcionamento** | Priorização das correções, definição de responsáveis e prazos, reteste e reporte à gestão. |
