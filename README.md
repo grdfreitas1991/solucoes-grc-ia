@@ -131,6 +131,8 @@ Plataforma de gestão de riscos, normas e controles, com apoio de IA na análise
 
 ![Hub de Riscos](docs/telas/hub-de-riscos.svg)
 
+**Protótipo pronto.** [Agende uma apresentação](mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20Hub%20de%20Riscos).
+
 ---
 
 ## IAM Hub
@@ -147,6 +149,8 @@ Gestão de identidades e acessos, integrada ao Hub de Riscos.
 **Visão em destaque:** matriz de segregação de funções com os conflitos destacados.
 
 ![IAM Hub](docs/telas/iam-hub.svg)
+
+**Protótipo pronto.** [Agende uma apresentação](mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20IAM%20Hub).
 
 ---
 
@@ -165,6 +169,8 @@ Apoio às rotinas de prevenção à lavagem de dinheiro e ao financiamento do te
 
 ![Hub de PLD](docs/telas/hub-de-pld.svg)
 
+**Protótipo pronto.** [Agende uma apresentação](mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20Hub%20de%20PLD).
+
 ---
 
 ## Solução de GCN
@@ -181,6 +187,8 @@ Gestão de continuidade de negócios, da análise de impacto ao teste.
 **Visão em destaque:** mapa de dependências entre processos e sistemas, com os tempos de recuperação.
 
 ![Solução de GCN](docs/telas/gcn.svg)
+
+**Protótipo pronto.** [Agende uma apresentação](mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20Solu%C3%A7%C3%A3o%20de%20GCN).
 
 ---
 
@@ -199,6 +207,8 @@ Gestão do ciclo de vida de contratos, integrada aos demais hubs.
 
 ![Pacta CLM](docs/telas/pacta-clm.svg)
 
+**Protótipo pronto.** [Agende uma apresentação](mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20Pacta%20CLM).
+
 ---
 
 ## OffSec Copilot
@@ -215,6 +225,8 @@ Projeto de laboratório: agente de apoio a testes de intrusão, usado apenas em 
 
 ![OffSec Copilot](docs/telas/offsec-copilot.svg)
 
+**Protótipo pronto.** [Agende uma apresentação](mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20OffSec%20Copilot).
+
 ---
 
 ## Trilhas de capacitação
@@ -228,6 +240,8 @@ Cursos práticos emitidos pela Seconscientizar: Claude do zero, Automação do z
 **Visão em destaque:** página de uma trilha com o progresso do aluno.
 
 ![Trilhas de capacitação](docs/telas/trilhas.svg)
+
+**Protótipo pronto.** [Agende uma apresentação](mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20Trilhas%20de%20capacita%C3%A7%C3%A3o).
 
 ---
 
