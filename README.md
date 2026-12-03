@@ -16,6 +16,8 @@
 
 Esta página não tem formulário, não pede senha e não registra quem passa por aqui. A isca foi só o presente.
 
+<p align="center"><sub><i>“O prudente percebe o perigo e busca refúgio; o inexperiente segue adiante e sofre as consequências.”</i><br>Provérbios 22:3 (NVI)</sub></p>
+
 ### Por que fiz isso
 
 Minha apresentação mudou de endereço, e este link antigo já estava em currículos que eu tinha enviado. Sem um plano, ele quebraria e o meu processo principal, **me apresentar**, pararia. Então tratei a mudança como um risco: mapeei o impacto e deixei este caminho pronto antes de mudar.
@@ -41,6 +43,8 @@ Minha apresentação mudou de endereço, e este link antigo já estava em currí
 <br>
 
 > **Mudança feita, impacto mapeado, continuidade garantida. É isso que eu levo para a sua empresa.**
+
+<img src="docs/pilares.svg" alt="Os três pilares. Missão: Provérbios 21:5. Visão: Provérbios 22:3. Valores: Provérbios 22:29 (NVI).">
 
 <p align="center"><a href="https://github.com/grdfreitas1991/Welcome-"><img src="docs/botao-welcome.svg" width="400" alt="Agora sim: abrir o portfólio"></a></p>
 
