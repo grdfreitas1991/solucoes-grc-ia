@@ -82,6 +82,22 @@ button{font:inherit;color:inherit}
 @keyframes vt-trava{0%,6%{transform:scale(1.9) rotate(45deg);opacity:.35}30%{transform:scale(1) rotate(0);opacity:1}36%{transform:scale(1.12)}42%,100%{transform:scale(1);opacity:1}}
 .abre-lado{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:34px clamp(22px,3.4vw,48px)}
 .abre-lado h1{font-size:clamp(32px,3.6vw,48px);font-weight:700;letter-spacing:-.035em}
+ .capa{display:flex;align-items:center;gap:20px}
+.retrato{position:relative;flex:none;width:132px;height:132px;border-radius:30px;overflow:hidden;background:linear-gradient(150deg,var(--marca),var(--marca-esc));box-shadow:0 0 0 4px var(--folha),0 0 0 6px var(--marca-suave),0 18px 36px -18px rgba(14,107,115,.7);display:grid;place-items:center}
+.retrato img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.retrato b{color:#fff;font-size:40px;font-weight:700;letter-spacing:-.03em}
+.retrato::after{content:"";position:absolute;right:8px;bottom:8px;width:14px;height:14px;border-radius:50%;background:var(--mira);box-shadow:0 0 0 3px var(--folha)}
+.capa .eyebrow{margin-bottom:8px}
+.li-cartao{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--texto);border:1px solid var(--linha);background:var(--folha-2);border-radius:14px;padding:10px 14px 10px 10px;max-width:420px;transition:border-color .15s,box-shadow .15s}
+.li-cartao:hover{border-color:var(--marca);box-shadow:0 0 0 3px color-mix(in srgb,var(--marca) 14%,transparent)}
+.li-cartao img{flex:none;width:84px;height:84px;border-radius:9px;background:#fff;border:1px solid var(--linha)}
+.li-cartao small{display:block;font-size:12px;color:var(--apoio)}
+.li-cartao b{display:block;color:var(--tinta);font-size:15.5px}
+.li-cartao em{display:block;font-style:normal;font-size:12.5px;color:var(--marca);word-break:break-all}
+.li-cartao.escuro{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16);color:#DCE5EE;padding:8px 12px 8px 8px}
+.li-cartao.escuro img{width:72px;height:72px}
+.li-cartao.escuro b{color:#fff}.li-cartao.escuro small{color:var(--noite-texto)}
+@media (max-width:560px){.capa{flex-direction:column;align-items:flex-start;gap:14px}.retrato{width:104px;height:104px;border-radius:24px}}
 .abre-lado .papel{font-size:17px;color:var(--apoio)}
 .abre-lado .bio{font-size:16px;max-width:52ch}
 .acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
@@ -319,7 +335,7 @@ section.bloco{padding:64px 0 8px}
 .fecho .miolo{position:relative;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:end}
 .fecho h2{color:#fff;font-size:clamp(26px,2.8vw,36px)}
 .fecho p{color:var(--noite-texto);margin-top:10px}
-.fecho .acoes{justify-content:flex-end}
+.fecho .acoes{justify-content:flex-end;align-items:center}
 .direitos{font-size:12.5px;color:#8696A7;margin-top:28px;border-top:1px solid rgba(255,255,255,.1);padding-top:14px;grid-column:1/-1}
 
 @media (max-width:980px){
@@ -367,14 +383,21 @@ section.bloco{padding:64px 0 8px}
       <svg class="vt-arte" viewBox="0 0 400 400" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="200" cy="200" r="190" stroke-opacity=".10"/><circle cx="200" cy="200" r="150" stroke-opacity=".14"/><circle cx="200" cy="200" r="110" stroke-opacity=".18" stroke-dasharray="4 8"/><circle cx="200" cy="200" r="70" stroke-opacity=".24"/><path d="M200 10v380M10 200h380M66 66l268 268M334 66 66 334" stroke-opacity=".06"/></g><g fill="currentColor"><circle cx="200" cy="50" r="4" fill-opacity=".7"/><circle cx="330" cy="225" r="3.5" fill-opacity=".55"/><circle cx="96" cy="296" r="3.5" fill-opacity=".55"/><circle cx="270" cy="139" r="3" fill-opacity=".45"/><circle cx="130" cy="160" r="3" fill-opacity=".45"/></g><g class="vt-mira-rota"><g class="vt-mira"><path class="vt-mira-cantos" d="M-18 -8V-18H-8M8 -18H18V-8M18 8V18H8M-8 18H-18V8"/><path class="vt-mira-cruz" d="M-26 0H-10M10 0H26M0 -26V-10M0 10V26"/><circle class="vt-mira-centro" r="3"/></g></g></svg>
     </aside>
     <div class="abre-lado">
-      <span class="eyebrow">Olá! Obrigado por passar por aqui.</span>
-      <h1>Gustavo Roberto de Freitas</h1>
+      <div class="capa">
+        <span class="retrato"><img src="foto.jpg" alt="Foto de Gustavo Roberto de Freitas" width="132" height="132" onerror="this.parentNode.classList.add('sem');this.remove()"><b aria-hidden="true">GF</b></span>
+        <div><span class="eyebrow">Olá! Obrigado por passar por aqui.</span>
+        <h1>Gustavo Roberto de Freitas</h1></div>
+      </div>
       <p class="papel">Riscos · Controles Internos · Privacidade · IA aplicada</p>
       <p class="bio">Lidero a 2ª linha de defesa de um banco, sou Encarregado de Dados (DPO) e faço duas coisas bem: <b>coloco áreas de riscos e controles de pé com um plano diretor</b> e <b>construo soluções de IA e automação</b> para sustentar esse plano.</p>
       <div class="selos"><span>2ª linha de defesa</span><span>Encarregado de Dados (DPO)</span><span>Plano diretor</span><span>IA aplicada a GRC</span></div>
       <div class="acoes">
         <a class="btn" href="#plano"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>Ver o método</a><a class="btn ghost" href="#experiencia">Experimentar uma solução</a>
-              </div>
+      </div>
+      <a class="li-cartao" href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener">
+        <img src="linkedin-qr.svg" alt="QR Code para o LinkedIn" width="84" height="84">
+        <span><small>Aponte a câmera ou clique</small><b>Me encontre no LinkedIn</b><em>linkedin.com/in/gustavo-roberto-de-freitas</em></span>
+      </a>
     </div>
   </div>
 </div>
@@ -636,6 +659,7 @@ section.bloco{padding:64px 0 8px}
     <div class="acoes">
       <a class="btn" href="mailto:grdfreit@gmail.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>grdfreit@gmail.com</a>
       <a class="btn claro" href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="li-cartao escuro" href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener"><img src="linkedin-qr.svg" alt="QR Code para o LinkedIn" width="84" height="84"><span><small>Aponte a câmera</small><b>LinkedIn</b></span></a>
     </div>
     <p class="direitos">Todos os direitos reservados. Os nomes, as telas e as descrições desta página são de minha autoria. O código-fonte não está disponível e não pode ser reproduzido. As telas são ilustrações conceituais com dados fictícios, e o conteúdo borrado é texto ilustrativo.</p>
   </div>
