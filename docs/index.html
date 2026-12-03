@@ -6,6 +6,21 @@
 <title>Um presente para você</title>
 <meta name="description" content="Você chegou pelo endereço antigo. Tem um presente para você.">
 <meta name="theme-color" content="#0B1626">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1626'/%3E%3Crect x='16' y='30' width='32' height='22' rx='3' fill='%230E6B73'/%3E%3Crect x='13' y='22' width='38' height='10' rx='3' fill='%2314929B'/%3E%3Crect x='29' y='22' width='6' height='30' fill='%23F5C518'/%3E%3Cpath d='M32 22c-4-8-13-10-14-5s9 5 14 5zM32 22c4-8 13-10 14-5s-9 5-14 5z' fill='%23F5C518'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://grdfreitas1991.github.io/solucoes-grc-ia/">
+<link rel="alternate" hreflang="pt-BR" href="https://grdfreitas1991.github.io/solucoes-grc-ia/">
+<link rel="alternate" hreflang="en" href="https://grdfreitas1991.github.io/solucoes-grc-ia/en/">
+<link rel="alternate" hreflang="es" href="https://grdfreitas1991.github.io/solucoes-grc-ia/es/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tem um presente para você">
+<meta property="og:description" content="Você chegou pelo endereço antigo. E isso é de propósito. Leva 30 segundos.">
+<meta property="og:url" content="https://grdfreitas1991.github.io/solucoes-grc-ia/">
+<meta property="og:image" content="https://grdfreitas1991.github.io/solucoes-grc-ia/og/og-pt.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="700">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<script>try{if(localStorage.getItem("gf-daltonico")==="1")document.documentElement.dataset.cb="1"}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
@@ -125,6 +140,33 @@ img{max-width:100%;height:auto;display:block}
 .quem p{color:var(--apoio);font-size:14.5px;margin-top:4px}
 .privado{font-size:12.5px;color:var(--apoio);margin-top:18px;opacity:.85}
 
+
+.dir{display:flex;align-items:center;gap:8px}
+.idiomas{display:flex;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:2px;backdrop-filter:blur(6px)}
+.idiomas a{font-size:12px;font-weight:700;letter-spacing:.04em;color:#B4C2D0;text-decoration:none;padding:5px 8px;border-radius:999px;line-height:1.2}
+.idiomas a:hover{color:#fff}
+.idiomas a[aria-current]{background:#fff;color:var(--marca)}
+.cb{width:32px;height:32px;display:grid;place-items:center;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#B4C2D0;cursor:pointer;padding:0}
+.cb:hover{color:#fff}
+.cb svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cb[aria-pressed="true"]{background:var(--mira);border-color:var(--mira);color:var(--tinta)}
+.pilares{margin-top:44px}
+.pilares h3{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--apoio);text-align:center;margin-bottom:20px}
+.pil-grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.pil-grade figure{margin:0;padding-top:12px;border-top:2px solid #C9D0D8}
+.pil-grade small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--apoio);margin-bottom:6px}
+.pil-grade blockquote{margin:0;font-style:italic;font-size:14.5px;line-height:1.55;color:var(--apoio)}
+.pil-grade figcaption{margin-top:8px;font-size:12px;font-weight:600;color:var(--apoio)}
+.pil-grade figure.on{border-top-color:var(--marca)}
+.pil-grade figure.on small,.pil-grade figure.on figcaption{color:var(--marca)}
+.pil-grade figure.on blockquote{color:var(--tinta)}
+.pil-nota{text-align:center;font-size:12px;color:var(--apoio);margin-top:18px;opacity:.85}
+@media (max-width:700px){.pil-grade{grid-template-columns:minmax(0,1fr);gap:18px}}
+@media (max-width:560px){.dir{gap:6px}.atalho .longo{display:none}.idiomas a{padding:5px 6px}}
+.placa-cel{display:none}
+@media (max-width:560px){.topo>.placa{display:none}.placa-cel{display:inline-flex;margin-bottom:4px}.topo{justify-content:flex-end}}
+:root[data-cb="1"] .selo{color:#005A8D;background:#E1EEF7}
+:root[data-cb="1"] .figura{filter:saturate(.5) contrast(1.05)}
 @media (max-width:560px){.placa{font-size:12px;padding:6px 11px}.placa .longo{display:none}.atalho{padding:8px 13px;font-size:13px}.raios{inset:-28%}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none !important;transition:none !important}.aparece{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
@@ -132,12 +174,17 @@ img{max-width:100%;height:auto;display:block}
 <body>
 <header class="topo">
   <span class="placa"><i></i>Em manutenção<span class="longo">, mas você não será impactado</span></span>
-  <a class="btn atalho" href="https://github.com/grdfreitas1991/Welcome-">Ir direto para o portfólio<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <div class="dir">
+    <nav class="idiomas" aria-label="Idioma"><a href="index.html" lang="pt-BR" aria-current="true" title="Português">PT</a><a href="en/index.html" lang="en" title="English">EN</a><a href="es/index.html" lang="es" title="Español">ES</a></nav>
+    <button type="button" class="cb" id="cb" aria-pressed="false" title="Modo para daltônicos" aria-label="Modo para daltônicos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3.2"/></svg></button>
+    <a class="btn atalho" href="https://grdfreitas1991.github.io/Welcome-/"><span><span class="longo">Ir direto para o </span>portfólio</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
 </header>
 
 <main id="pagina">
 <section class="palco" aria-labelledby="tit">
   <div class="cena">
+    <span class="placa placa-cel"><i></i>Em manutenção, mas você não será impactado</span>
     <small>Você chegou pelo endereço antigo</small>
     <h1 id="tit">Tem um presente para você</h1>
     <p class="sub">E isso é de propósito. Leva 30 segundos.</p>
@@ -210,8 +257,16 @@ img{max-width:100%;height:auto;display:block}
     </div>
 
     <p class="fecho-frase">Mudança feita, impacto mapeado, continuidade garantida.<br><span>É isso que eu levo para a sua empresa.</span></p>
-    <img class="figura" src="pilares.svg" alt="Os três pilares. Missão: Provérbios 21:5. Visão: Provérbios 22:3. Valores: Provérbios 22:29 (NVI)." width="1200" height="240" loading="lazy">
-    <div class="ir"><a class="btn" href="https://github.com/grdfreitas1991/Welcome-">Agora sim: abrir o portfólio<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <section class="pilares" aria-labelledby="pil-tit">
+      <h3 id="pil-tit">Os três pilares</h3>
+      <div class="pil-grade">
+        <figure><small>Missão</small><blockquote>“Os planos bem elaborados levam à fartura; mas o apressado sempre acaba na miséria.”</blockquote><figcaption>Provérbios 21:5</figcaption></figure>
+        <figure class="on"><small>Visão</small><blockquote>“O prudente percebe o perigo e busca refúgio; o inexperiente segue adiante e sofre as consequências.”</blockquote><figcaption>Provérbios 22:3</figcaption></figure>
+        <figure><small>Valores</small><blockquote>“Você já observou um homem habilidoso em seu trabalho? Será promovido ao serviço real; não trabalhará para gente obscura.”</blockquote><figcaption>Provérbios 22:29</figcaption></figure>
+      </div>
+      <p class="pil-nota">Citações da Nova Versão Internacional (NVI).</p>
+    </section>
+    <div class="ir"><a class="btn" href="https://grdfreitas1991.github.io/Welcome-/">Agora sim: abrir o portfólio<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
 
     <div class="quem">
       <div class="fotos">
@@ -220,7 +275,7 @@ img{max-width:100%;height:auto;display:block}
       </div>
       <h3>Gustavo Roberto de Freitas</h3>
       <p>Riscos · Controles Internos · Privacidade · IA aplicada</p>
-      <p><a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener">Fale comigo no LinkedIn</a> · <a href="https://github.com/grdfreitas1991/Welcome-">Portfólio completo</a></p>
+      <p><a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener">Fale comigo no LinkedIn</a> · <a href="https://grdfreitas1991.github.io/Welcome-/">Portfólio completo</a></p>
       <p class="privado">Sem formulário, sem cookies, sem rastreamento.</p>
     </div>
   </div>
@@ -244,6 +299,9 @@ img{max-width:100%;height:auto;display:block}
   document.getElementById("caixa").addEventListener("click",abrir);
   if(location.hash==="#presente"){b.classList.add("aberto")}
 })();
+
+(function(){var b=document.getElementById("cb"),r=document.documentElement;function p(){b.setAttribute("aria-pressed",r.dataset.cb==="1")}p();
+ b.addEventListener("click",function(){if(r.dataset.cb==="1")delete r.dataset.cb;else r.dataset.cb="1";try{localStorage.setItem("gf-daltonico",r.dataset.cb==="1"?"1":"0")}catch(e){}p()});})();
 </script>
 </body>
 </html>
