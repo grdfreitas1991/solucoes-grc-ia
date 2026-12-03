@@ -1,6 +1,8 @@
 <img src="docs/placa-manutencao.svg" alt="Atenção: estamos em manutenção, mas você não será impactado.">
 
-<br><br><br>
+<p align="center"><a href="https://github.com/grdfreitas1991/Welcome-"><img src="docs/botao-portfolio.svg" width="360" alt="Ir direto para o portfólio"></a><br><sub>Com pressa? É só clicar. Tem 30 segundos? Abra o presente.</sub></p>
+
+<br>
 
 [![Tem um presente para você](docs/presente.svg)](#abra-o-presente)
 
@@ -10,58 +12,45 @@
 
 <br>
 
-## 🎣 Você acabou de cair num phishing demonstrativo
+<img src="docs/revelacao.svg" alt="Fique tranquilo: era uma demonstração. Um phishing do bem. Nada foi coletado, nenhum dado saiu daqui.">
 
-Calma: nada foi coletado. Esta página não pede senha, não tem formulário e não registra quem passa por aqui. A isca foi só o presente, e ela funcionou porque despertou curiosidade, que é exatamente o gatilho que um phishing real explora.
+Esta página não tem formulário, não pede senha e não registra quem passa por aqui. A isca foi só o presente.
 
-### Por que existe esta página
+### Por que fiz isso
 
-Minha apresentação mudou de endereço. Este link antigo já estava em currículos e materiais que eu tinha enviado. Se eu simplesmente mudasse de pasta, quem abrisse o link antigo encontraria uma página quebrada, e o meu **processo principal, me apresentar**, pararia.
+Minha apresentação mudou de endereço, e este link antigo já estava em currículos que eu tinha enviado. Sem um plano, ele quebraria e o meu processo principal, **me apresentar**, pararia. Então tratei a mudança como um risco: mapeei o impacto e deixei este caminho pronto antes de mudar.
 
-Então tratei a mudança como trato um risco: mapeei o impacto, mantive o endereço antigo de pé e coloquei aqui um caminho alternativo. Isso é **continuidade de negócios** aplicada ao meu próprio currículo. Mudança feita, impacto mapeado, processo principal funcionando.
+<img src="docs/continuidade.svg" alt="Link antigo, contingência e Welcome: continuidade de negócios na prática">
 
-### Onde isso aparece no meu trabalho
+### Onde isso está no meu trabalho
 
-- **Continuidade de negócios:** criei o sistema de gestão de continuidade de negócios, com análise de impacto, estratégia e planos, testes com evidência e governança. Também é um dos pilares do plano diretor que conduzo e uma das soluções do portfólio (Solução de GCN).
-- **Testes de phishing:** uso simulações de phishing como parte da conscientização em segurança, para medir e melhorar a forma como as pessoas reagem a uma isca. Esta página é uma versão inofensiva desse teste.
+- **Continuidade de negócios:** criei o sistema de gestão de continuidade (análise de impacto, planos, testes com evidência e governança). Ela também é um pilar do plano diretor que conduzo e uma das soluções do portfólio.
+- **Testes de phishing:** uso simulações de phishing na conscientização em segurança, para medir e melhorar a reação das pessoas a uma isca. Esta página é a versão inofensiva desse teste.
 
-### Onde o regulador pede isso
+### Onde o regulador pede
 
-**Continuidade de negócios:** Resolução CMN nº 4.557/2017, art. 7º, inciso IX (políticas e estratégias para a gestão de continuidade de negócios) e art. 20 (análise de impacto, planos de continuidade e testes e revisões com periodicidade adequada).
-
+**Continuidade de negócios:** Res. CMN nº 4.557/2017, art. 7º, IX, e art. 20 (análise de impacto, planos e testes periódicos).<br>
 <sub>❔ <a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" title="Não sabe o impacto disso na sua empresa? Meu módulo mostra quais controles devem existir e os impactos para o negócio. Fale comigo.">Qual o impacto disso na sua empresa? Fale comigo</a></sub>
 
-**Testes de continuidade com cenários de incidentes cibernéticos:** Resolução CMN nº 4.893/2021, art. 3º, inciso V, alínea "a", e arts. 19 a 21. O relatório anual inclui os resultados desses testes (art. 8º, § 1º, inciso IV, na redação da Resolução CMN nº 5.274/2025).
-
+**Testes de continuidade com cenários de incidentes cibernéticos:** Res. CMN nº 4.893/2021, art. 3º, V, "a", e arts. 19 a 21; resultados no relatório anual (art. 8º, § 1º, IV, na redação da Res. CMN nº 5.274/2025).<br>
 <sub>❔ <a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" title="Não sabe o impacto disso na sua empresa? Meu módulo mostra quais controles devem existir e os impactos para o negócio. Fale comigo.">Qual o impacto disso na sua empresa? Fale comigo</a></sub>
 
-**Capacitação e avaliação das pessoas em segurança:** Resolução CMN nº 4.893/2021, art. 3º, inciso VI, alínea "a": a política de segurança cibernética deve prever "programas de capacitação e de avaliação periódica de pessoal". O teste de phishing é uma das formas de fazer essa avaliação; a norma não cita phishing pelo nome.
-
+**Capacitação e avaliação das pessoas:** Res. CMN nº 4.893/2021, art. 3º, VI, "a" ("programas de capacitação e de avaliação periódica de pessoal"). A norma não cita phishing pelo nome; o teste é uma forma de fazer essa avaliação.<br>
 <sub>❔ <a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" title="Não sabe o impacto disso na sua empresa? Meu módulo mostra quais controles devem existir e os impactos para o negócio. Fale comigo.">Qual o impacto disso na sua empresa? Fale comigo</a></sub>
 
 <br>
 
-## 👉 [Agora sim: ir para a minha apresentação, Welcome](https://github.com/grdfreitas1991/Welcome-)
+> **Mudança feita, impacto mapeado, continuidade garantida. É isso que eu levo para a sua empresa.**
+
+<p align="center"><a href="https://github.com/grdfreitas1991/Welcome-"><img src="docs/botao-welcome.svg" width="400" alt="Agora sim: abrir o portfólio"></a></p>
 
 </details>
 
 <br>
 
-## Gustavo Roberto de Freitas
+<p align="center">
+<a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a"><img src="docs/foto.jpg" width="120" alt="Foto de Gustavo Roberto de Freitas"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a"><img src="docs/linkedin-qr.svg" width="120" alt="QR Code para o LinkedIn"></a>
+</p>
 
-Riscos · Controles Internos · Privacidade · IA aplicada
-
-<table>
-<tr>
-<td width="190" align="center"><a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a"><img src="docs/foto.jpg" width="160" alt="Foto de Gustavo Roberto de Freitas"></a></td>
-<td width="190" align="center"><a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a"><img src="docs/linkedin-qr.svg" width="160" alt="QR Code para o LinkedIn"></a><br><sub>Aponte a câmera</sub></td>
-<td>
-<b>Me encontre no LinkedIn</b><br>
-<a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a">linkedin.com/in/gustavo-roberto-de-freitas-32772916a</a>
-</td>
-</tr>
-</table>
-
-## 👉 [Ir para o meu portfólio: Welcome](https://github.com/grdfreitas1991/Welcome-)
-
-A apresentação completa, com o plano diretor em destaque e as soluções de GRC com IA, está em [github.com/grdfreitas1991/Welcome-](https://github.com/grdfreitas1991/Welcome-).
+<h3 align="center">Gustavo Roberto de Freitas</h3>
+<p align="center">Riscos · Controles Internos · Privacidade · IA aplicada<br><a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a">Fale comigo no LinkedIn</a> · <a href="https://github.com/grdfreitas1991/Welcome-">Portfólio completo</a></p>
