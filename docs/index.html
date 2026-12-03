@@ -83,10 +83,10 @@ button{font:inherit;color:inherit}
 .abre-lado{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:34px clamp(22px,3.4vw,48px)}
 .abre-lado h1{font-size:clamp(32px,3.6vw,48px);font-weight:700;letter-spacing:-.035em}
  .capa{display:flex;align-items:center;gap:20px}
-.retrato{position:relative;flex:none;width:132px;height:132px;border-radius:30px;overflow:hidden;background:linear-gradient(150deg,var(--marca),var(--marca-esc));box-shadow:0 0 0 4px var(--folha),0 0 0 6px var(--marca-suave),0 18px 36px -18px rgba(14,107,115,.7);display:grid;place-items:center}
+.retrato{position:relative;flex:none;width:132px;height:132px;border-radius:50%;overflow:hidden;background:linear-gradient(150deg,var(--marca),var(--marca-esc));box-shadow:0 0 0 4px var(--folha),0 0 0 6px var(--marca-suave),0 18px 36px -18px rgba(14,107,115,.7);display:grid;place-items:center}
 .retrato img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .retrato b{color:#fff;font-size:40px;font-weight:700;letter-spacing:-.03em}
-.retrato::after{content:"";position:absolute;right:8px;bottom:8px;width:14px;height:14px;border-radius:50%;background:var(--mira);box-shadow:0 0 0 3px var(--folha)}
+.retrato::after{content:none;position:absolute;right:12px;bottom:12px;width:14px;height:14px;border-radius:50%;background:var(--mira);box-shadow:0 0 0 3px var(--folha)}
 .capa .eyebrow{margin-bottom:8px}
 .li-cartao{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--texto);border:1px solid var(--linha);background:var(--folha-2);border-radius:14px;padding:10px 14px 10px 10px;max-width:420px;transition:border-color .15s,box-shadow .15s}
 .li-cartao:hover{border-color:var(--marca);box-shadow:0 0 0 3px color-mix(in srgb,var(--marca) 14%,transparent)}
@@ -97,7 +97,7 @@ button{font:inherit;color:inherit}
 .li-cartao.escuro{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16);color:#DCE5EE;padding:8px 12px 8px 8px}
 .li-cartao.escuro img{width:72px;height:72px}
 .li-cartao.escuro b{color:#fff}.li-cartao.escuro small{color:var(--noite-texto)}
-@media (max-width:560px){.capa{flex-direction:column;align-items:flex-start;gap:14px}.retrato{width:104px;height:104px;border-radius:24px}}
+@media (max-width:560px){.capa{flex-direction:column;align-items:flex-start;gap:14px}.retrato{width:104px;height:104px}}
 .abre-lado .papel{font-size:17px;color:var(--apoio)}
 .abre-lado .bio{font-size:16px;max-width:52ch}
 .acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
