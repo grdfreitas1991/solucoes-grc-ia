@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Um presente para você</title>
+<meta name="description" content="Você chegou pelo endereço antigo. Tem um presente para você.">
+<meta name="theme-color" content="#0B1626">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<style>
+/* Esta página não tem formulário, não usa cookies e não envia nada a lugar nenhum. */
+:root{
+  --papel:#F3F5F7;--folha:#FFFFFF;--tinta:#0F1B2D;--texto:#273240;--apoio:#5F6B7B;--linha:#E2E6EB;
+  --marca:#0E6B73;--marca-esc:#0A535A;--marca-luz:#7FD3D9;--mira:#F5C518;--noite-1:#0B1626;--noite-2:#0E2034;--noite-texto:#B4C2D0;
+  --ui:"Instrument Sans","Segoe UI",system-ui,-apple-system,Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--noite-1);color:var(--texto);font-family:var(--ui);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;color:var(--tinta);line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0}
+a{color:var(--marca)}
+img{max-width:100%;height:auto;display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;border:0;transition:transform .15s,background .15s,box-shadow .15s}
+.btn:active{transform:translateY(1px) scale(.99)}
+:focus-visible{outline:2px solid var(--mira);outline-offset:3px;border-radius:12px}
+
+/* ===== topo ===== */
+.topo{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:max(12px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 12px max(16px,env(safe-area-inset-left))}
+.placa{display:inline-flex;align-items:center;gap:0;font-size:13px;font-weight:600;color:#FBE7A1;background:rgba(245,197,24,.10);border:1px solid rgba(245,197,24,.35);border-radius:999px;padding:7px 14px}
+.placa i{margin-right:9px;width:8px;height:8px;border-radius:50%;background:var(--mira);box-shadow:0 0 0 0 rgba(245,197,24,.6);animation:bip 1.8s infinite}
+@keyframes bip{70%{box-shadow:0 0 0 8px rgba(245,197,24,0)}100%{box-shadow:0 0 0 0 rgba(245,197,24,0)}}
+.atalho{font-size:14px;color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);padding:9px 16px;backdrop-filter:blur(6px)}
+.atalho:hover{background:rgba(255,255,255,.16)}
+.atalho svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+/* ===== palco ===== */
+.palco{position:relative;min-height:100svh;display:grid;place-items:center;overflow:hidden;color:#fff;text-align:center;
+  background:radial-gradient(60% 55% at 50% 58%,rgba(14,107,115,.55),rgba(14,107,115,0) 70%),linear-gradient(160deg,var(--noite-1),var(--noite-2) 60%,#0A1726)}
+.palco::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:36px 36px;-webkit-mask-image:radial-gradient(70% 60% at 50% 55%,#000,transparent);mask-image:radial-gradient(70% 60% at 50% 55%,#000,transparent)}
+.cena{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:14px;padding:96px 16px 56px;width:100%;max-width:760px}
+.cena small{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--marca-luz)}
+.cena h1{color:#fff;font-size:clamp(34px,6.2vw,64px);letter-spacing:-.035em}
+.cena .sub{color:var(--noite-texto);font-size:clamp(15px,2.2vw,18px);max-width:520px}
+
+.caixa{position:relative;width:min(72vw,340px);aspect-ratio:1;margin:18px 0 6px;cursor:pointer;border:0;background:none;padding:0;-webkit-tap-highlight-color:transparent}
+.raios{pointer-events:none;position:absolute;inset:-38%;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(245,197,24,.16) 0 7deg,transparent 7deg 22deg);-webkit-mask-image:radial-gradient(circle,#000 18%,transparent 62%);mask-image:radial-gradient(circle,#000 18%,transparent 62%);animation:gira 26s linear infinite}
+.halo{pointer-events:none;position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle,rgba(245,197,24,.35),rgba(245,197,24,0) 62%);animation:pulsa 2.8s ease-in-out infinite}
+.caixa svg{position:relative;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45))}
+.flutua{animation:respira 3.2s ease-in-out infinite;transform-origin:50% 90%;transform-box:fill-box}
+.tampa{transform-box:fill-box;transform-origin:50% 100%;animation:espia 4.6s ease-in-out infinite}
+.fresta{opacity:0;animation:fresta 4.6s ease-in-out infinite}
+.laco{transform-box:fill-box;transform-origin:50% 100%;animation:balanca 3.2s ease-in-out infinite}
+.faisca{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--mira);box-shadow:0 0 12px 3px rgba(245,197,24,.7);opacity:0;animation:brilha 2.6s ease-in-out infinite}
+.faisca:nth-child(1){left:8%;top:22%}.faisca:nth-child(2){right:6%;top:14%;animation-delay:.7s}.faisca:nth-child(3){right:2%;bottom:30%;animation-delay:1.3s;width:4px;height:4px}.faisca:nth-child(4){left:3%;bottom:18%;animation-delay:1.9s;width:4px;height:4px}.faisca:nth-child(5){left:46%;top:-4%;animation-delay:1s}
+@keyframes gira{to{transform:rotate(360deg)}}
+@keyframes pulsa{50%{transform:scale(1.12);opacity:.75}}
+@keyframes respira{50%{transform:translateY(-10px) scale(1.02)}}
+@keyframes espia{0%,62%,100%{transform:none}70%{transform:translateY(-14px) rotate(-3deg)}76%{transform:translateY(-4px) rotate(1.5deg)}82%{transform:translateY(-10px) rotate(-1deg)}90%{transform:none}}
+@keyframes fresta{0%,62%,92%,100%{opacity:0}70%,84%{opacity:1}}
+@keyframes balanca{50%{transform:rotate(3deg)}}
+@keyframes brilha{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1.2)}}
+
+.abrir{position:relative;z-index:2;font-size:17px;color:var(--tinta);background:var(--mira);padding:15px 30px;box-shadow:0 0 0 0 rgba(245,197,24,.55),0 14px 30px -12px rgba(245,197,24,.7);animation:chama 2.2s infinite}
+.abrir:hover{background:#FFD43B}
+.abrir svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+@keyframes chama{70%{box-shadow:0 0 0 14px rgba(245,197,24,0),0 14px 30px -12px rgba(245,197,24,.7)}100%{box-shadow:0 0 0 0 rgba(245,197,24,0),0 14px 30px -12px rgba(245,197,24,.7)}}
+.dica{font-size:13px;color:var(--noite-texto);opacity:.8}
+
+/* abrindo */
+.abrindo .flutua{animation:treme .5s ease-in-out}
+.abrindo .tampa{animation:voa .9s .45s cubic-bezier(.2,.7,.2,1) forwards}
+.abrindo .fresta{animation:none;opacity:1;transition:opacity .2s .4s}
+.abrindo .raios{animation:gira 3s linear infinite;inset:-80%;transition:inset .8s}
+@keyframes treme{20%{transform:rotate(-5deg)}40%{transform:rotate(5deg)}60%{transform:rotate(-3deg)}80%{transform:rotate(2deg)}}
+@keyframes voa{to{transform:translateY(-260px) rotate(-24deg);opacity:0}}
+.flash{position:fixed;inset:0;z-index:50;pointer-events:none;opacity:0;background:radial-gradient(circle at 50% 55%,#fff 0,#FFF7D6 35%,#fff 70%)}
+.flash.vai{animation:flash 1.3s ease-out forwards}
+@keyframes flash{0%{opacity:0}22%{opacity:1}100%{opacity:0}}
+
+/* ===== revelação ===== */
+.revela{background:var(--papel);display:none}
+.aberto .revela{display:block}
+.aberto .palco{display:none}
+.aberto .revela{padding-top:64px}
+.aberto .topo{background:rgba(11,22,38,.94);backdrop-filter:blur(8px)}
+.miolo{max-width:820px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left))}
+.aparece{opacity:0;transform:translateY(18px)}
+.aberto .aparece{animation:sobe .7s cubic-bezier(.2,.8,.2,1) forwards}
+.aberto .aparece:nth-child(2){animation-delay:.12s}.aberto .aparece:nth-child(3){animation-delay:.24s}.aberto .aparece:nth-child(4){animation-delay:.36s}
+@keyframes sobe{to{opacity:1;transform:none}}
+.bloco{padding:56px 0 0}
+.selo{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#1B6B3E;background:#E4F2E9;border-radius:999px;padding:6px 12px}
+.virada h2{font-size:clamp(28px,4.6vw,44px);margin:14px 0 10px}
+.virada p{font-size:18px;color:var(--apoio)}
+.verso{margin:28px auto 0;text-align:center;font-style:italic;color:var(--apoio);font-size:15px;max-width:560px}
+.verso cite{display:block;font-style:normal;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--marca);margin-top:6px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--marca);margin-bottom:10px}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--marca);border-radius:2px}
+.bloco h3{font-size:26px;margin-bottom:12px}
+.bloco p+p{margin-top:12px}
+.figura{margin-top:20px;border-radius:16px;overflow:hidden}
+.lista{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.lista li{background:var(--folha);border:1px solid var(--linha);border-radius:14px;padding:16px 18px}
+.lista b{color:var(--tinta)}
+.norma{background:var(--folha);border:1px solid var(--linha);border-radius:14px;padding:16px 18px}
+.norma+.norma{margin-top:12px}
+.norma b{color:var(--tinta)}
+.duvida{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font-size:13px;font-weight:600;text-decoration:none;color:var(--marca);background:#E4F1F1;border-radius:999px;padding:4px 11px}
+.duvida:hover{background:#D3EAEA}
+.fecho-frase{margin-top:48px;padding:26px 24px;border-radius:18px;background:linear-gradient(160deg,var(--noite-1),var(--noite-2));color:#fff;font-size:clamp(19px,2.8vw,24px);font-weight:700;letter-spacing:-.01em;line-height:1.35;text-align:center}
+.fecho-frase span{color:var(--mira)}
+.ir{margin:32px auto 0;display:flex;justify-content:center}
+.ir .btn{font-size:17px;color:#fff;background:var(--marca);padding:15px 28px;box-shadow:0 14px 30px -14px rgba(14,107,115,.8)}
+.ir .btn:hover{background:var(--marca-esc)}
+.ir svg{width:18px;height:18px;fill:none;stroke:var(--mira);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.quem{padding:56px 0 64px;text-align:center}
+.quem .fotos{display:flex;justify-content:center;gap:18px;margin-bottom:14px}
+.quem .fotos img{width:112px;height:112px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 8px 20px -10px rgba(15,27,45,.4)}
+.quem .fotos img.qr{border-radius:14px;background:#fff;padding:6px}
+.quem h3{font-size:20px}
+.quem p{color:var(--apoio);font-size:14.5px;margin-top:4px}
+.privado{font-size:12.5px;color:var(--apoio);margin-top:18px;opacity:.85}
+
+@media (max-width:560px){.placa{font-size:12px;padding:6px 11px}.placa .longo{display:none}.atalho{padding:8px 13px;font-size:13px}.raios{inset:-28%}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none !important;transition:none !important}.aparece{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="topo">
+  <span class="placa"><i></i>Em manutenção<span class="longo">, mas você não será impactado</span></span>
+  <a class="btn atalho" href="https://github.com/grdfreitas1991/Welcome-">Ir direto para o portfólio<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</header>
+
+<main id="pagina">
+<section class="palco" aria-labelledby="tit">
+  <div class="cena">
+    <small>Você chegou pelo endereço antigo</small>
+    <h1 id="tit">Tem um presente para você</h1>
+    <p class="sub">E isso é de propósito. Leva 30 segundos.</p>
+    <button class="caixa" type="button" id="caixa" aria-label="Abrir o presente">
+      <span class="raios" aria-hidden="true"></span><span class="halo" aria-hidden="true"></span>
+      <span aria-hidden="true"><i class="faisca"></i><i class="faisca"></i><i class="faisca"></i><i class="faisca"></i><i class="faisca"></i></span>
+      <svg viewBox="0 0 300 300" aria-hidden="true">
+        <defs>
+          <linearGradient id="cx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14929B"/><stop offset="1" stop-color="#0A535A"/></linearGradient>
+          <linearGradient id="tp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1AA6AF"/><stop offset="1" stop-color="#0E7A83"/></linearGradient>
+          <linearGradient id="fi" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E0AE0C"/><stop offset=".5" stop-color="#FFD84A"/><stop offset="1" stop-color="#E0AE0C"/></linearGradient>
+          <radialGradient id="lz" cx=".5" cy="1" r=".9"><stop offset="0" stop-color="#FFF6C9"/><stop offset="1" stop-color="#FFF6C9" stop-opacity="0"/></radialGradient>
+        </defs>
+        <g class="flutua">
+          <ellipse cx="150" cy="282" rx="96" ry="10" fill="#000" opacity=".28"/>
+          <path class="fresta" d="M60 132 L240 132 L300 40 L0 40 Z" fill="url(#lz)" opacity="0"/>
+          <rect x="62" y="132" width="176" height="146" rx="10" fill="url(#cx)"/>
+          <rect x="62" y="132" width="176" height="14" fill="#06393E" opacity=".35"/>
+          <rect x="136" y="132" width="28" height="146" fill="url(#fi)"/>
+          <path d="M62 200h176" stroke="#fff" stroke-opacity=".06" stroke-width="40"/>
+          <g class="tampa">
+            <rect x="50" y="96" width="200" height="42" rx="9" fill="url(#tp)"/>
+            <rect x="134" y="96" width="32" height="42" fill="url(#fi)"/>
+            <rect x="50" y="96" width="200" height="8" rx="4" fill="#fff" opacity=".18"/>
+            <g class="laco">
+              <path d="M150 96c-18-40-70-54-76-24-5 24 40 27 76 24z" fill="#F5C518" stroke="#C99A08" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M150 96c18-40 70-54 76-24 5 24-40 27-76 24z" fill="#F5C518" stroke="#C99A08" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M146 96l-16 34M154 96l16 34" stroke="#E0AE0C" stroke-width="9" stroke-linecap="round"/>
+              <circle cx="150" cy="94" r="12" fill="#FFD84A" stroke="#C99A08" stroke-width="3"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </button>
+    <button class="btn abrir" type="button" id="abrir"><svg viewBox="0 0 24 24"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>Abrir o presente</button>
+    <p class="dica">Ou toque na caixa.</p>
+  </div>
+</section>
+
+<section class="revela" id="presente" aria-live="polite">
+  <div class="miolo">
+    <div class="bloco virada">
+      <span class="selo aparece">✓ Nada foi coletado</span>
+      <h2 class="aparece">Fique tranquilo: era uma demonstração.</h2>
+      <p class="aparece">Um phishing do bem. Esta página não tem formulário, não pede senha e não registra quem passa por aqui. A isca foi só o presente.</p>
+      <p class="verso aparece">“O prudente percebe o perigo e busca refúgio; o inexperiente segue adiante e sofre as consequências.”<cite>Provérbios 22:3 · NVI</cite></p>
+    </div>
+
+    <div class="bloco">
+      <span class="eyebrow">Por que fiz isso</span>
+      <h3>Uma mudança tratada como risco</h3>
+      <p>Minha apresentação mudou de endereço, e este link antigo já estava em currículos que eu tinha enviado. Sem um plano, ele quebraria e o meu processo principal, <b>me apresentar</b>, pararia. Então mapeei o impacto e deixei este caminho pronto antes de mudar.</p>
+      <img class="figura" src="continuidade.svg" alt="Link antigo, contingência e Welcome: continuidade de negócios na prática" width="1200" height="250">
+    </div>
+
+    <div class="bloco">
+      <span class="eyebrow">Onde isso está no meu trabalho</span>
+      <ul class="lista">
+        <li><b>Continuidade de negócios, desde 2011.</b> Comecei como executor e hoje atuo com a visão de riscos, em ambientes on-premises, em nuvem e híbridos. Criei o sistema de gestão de continuidade (análise de impacto, planos, testes com evidência e governança). Ela também é um pilar do plano diretor que conduzo e uma das soluções do portfólio.</li>
+        <li><b>Conscientização e testes de phishing, desde 2011.</b> Já implementei plataformas gamificadas e uso simulações de phishing para medir e melhorar a reação das pessoas a uma isca. Esta página é a versão inofensiva desse teste. A experiência em aculturamento também está nas minhas trilhas de capacitação, com certificado emitido.</li>
+        <li><b>Sempre atualizado.</b> Acompanho as tendências e as mudanças de mercado e de tecnologia, e me adapto à realidade de cada empresa.</li>
+      </ul>
+    </div>
+
+    <div class="bloco">
+      <span class="eyebrow">Onde o regulador pede</span>
+      <div class="norma"><b>Continuidade de negócios:</b> Res. CMN nº 4.557/2017, art. 7º, IX, e art. 20 (análise de impacto, planos e testes periódicos).<br><a class="duvida" href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener" title="Não sabe o impacto disso na sua empresa? Meu módulo mostra quais controles devem existir e os impactos para o negócio. Fale comigo.">❔ Qual o impacto disso na sua empresa? Fale comigo</a></div>
+      <div class="norma"><b>Testes de continuidade com cenários de incidentes cibernéticos:</b> Res. CMN nº 4.893/2021, art. 3º, V, "a", e arts. 19 a 21; resultados no relatório anual (art. 8º, § 1º, IV, na redação da Res. CMN nº 5.274/2025).<br><a class="duvida" href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener" title="Não sabe o impacto disso na sua empresa? Meu módulo mostra quais controles devem existir e os impactos para o negócio. Fale comigo.">❔ Qual o impacto disso na sua empresa? Fale comigo</a></div>
+      <div class="norma"><b>Capacitação e avaliação das pessoas:</b> Res. CMN nº 4.893/2021, art. 3º, VI, "a" ("programas de capacitação e de avaliação periódica de pessoal"). A norma não cita phishing pelo nome; o teste é uma forma de fazer essa avaliação.<br><a class="duvida" href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener" title="Não sabe o impacto disso na sua empresa? Meu módulo mostra quais controles devem existir e os impactos para o negócio. Fale comigo.">❔ Qual o impacto disso na sua empresa? Fale comigo</a></div>
+    </div>
+
+    <p class="fecho-frase">Mudança feita, impacto mapeado, continuidade garantida.<br><span>É isso que eu levo para a sua empresa.</span></p>
+    <img class="figura" src="pilares.svg" alt="Os três pilares. Missão: Provérbios 21:5. Visão: Provérbios 22:3. Valores: Provérbios 22:29 (NVI)." width="1200" height="240" loading="lazy">
+    <div class="ir"><a class="btn" href="https://github.com/grdfreitas1991/Welcome-">Agora sim: abrir o portfólio<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+
+    <div class="quem">
+      <div class="fotos">
+        <a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener"><img src="foto.jpg" alt="Foto de Gustavo Roberto de Freitas" width="112" height="112" loading="lazy"></a>
+        <a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener"><img class="qr" src="linkedin-qr.svg" alt="QR Code para o LinkedIn" width="112" height="112" loading="lazy"></a>
+      </div>
+      <h3>Gustavo Roberto de Freitas</h3>
+      <p>Riscos · Controles Internos · Privacidade · IA aplicada</p>
+      <p><a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener">Fale comigo no LinkedIn</a> · <a href="https://github.com/grdfreitas1991/Welcome-">Portfólio completo</a></p>
+      <p class="privado">Sem formulário, sem cookies, sem rastreamento.</p>
+    </div>
+  </div>
+</section>
+</main>
+<div class="flash" id="flash" aria-hidden="true"></div>
+
+<script>
+"use strict";
+(function(){
+  var calmo=matchMedia("(prefers-reduced-motion: reduce)").matches,feito=false,b=document.body;
+  function revelar(){b.classList.add("aberto");var r=document.getElementById("presente");r.setAttribute("tabindex","-1");r.focus({preventScroll:true});r.scrollIntoView({behavior:calmo?"auto":"smooth"})}
+  function abrir(){
+    if(feito)return;feito=true;
+    if(calmo){revelar();return}
+    b.classList.add("abrindo");
+    setTimeout(function(){document.getElementById("flash").classList.add("vai")},900);
+    setTimeout(revelar,1180);
+  }
+  document.getElementById("abrir").addEventListener("click",abrir);
+  document.getElementById("caixa").addEventListener("click",abrir);
+  if(location.hash==="#presente"){b.classList.add("aberto")}
+})();
+</script>
+</body>
+</html>

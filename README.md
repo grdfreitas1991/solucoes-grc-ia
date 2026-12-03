@@ -4,11 +4,11 @@
 
 <br>
 
-[![Tem um presente para você](docs/presente.svg)](#abra-o-presente)
+[![Tem um presente para você. Clique para abrir.](docs/presente.svg)](https://grdfreitas1991.github.io/solucoes-grc-ia/)
 
 <a id="abra-o-presente"></a>
 <details>
-<summary><b>🎁 Clique aqui para abrir o presente</b></summary>
+<summary><b>🎁 Prefere abrir aqui mesmo? Clique</b></summary>
 
 <br>
 
