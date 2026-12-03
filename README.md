@@ -29,15 +29,15 @@ Então tratei a mudança como trato um risco: mapeei o impacto, mantive o endere
 
 **Continuidade de negócios:** Resolução CMN nº 4.557/2017, art. 7º, inciso IX (políticas e estratégias para a gestão de continuidade de negócios) e art. 20 (análise de impacto, planos de continuidade e testes e revisões com periodicidade adequada).
 
-<sub>❔ <a href="mailto:grdfreit@gmail.com?subject=Quero%20entender%20o%20impacto%20regulat%C3%B3rio%20na%20minha%20empresa" title="Não sabe o impacto disso na sua empresa? Meu módulo mostra quais controles devem existir e os impactos para o negócio. Fale comigo.">Qual o impacto disso na sua empresa? Fale comigo</a></sub>
+<sub>❔ <a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" title="Não sabe o impacto disso na sua empresa? Meu módulo mostra quais controles devem existir e os impactos para o negócio. Fale comigo.">Qual o impacto disso na sua empresa? Fale comigo</a></sub>
 
 **Testes de continuidade com cenários de incidentes cibernéticos:** Resolução CMN nº 4.893/2021, art. 3º, inciso V, alínea "a", e arts. 19 a 21. O relatório anual inclui os resultados desses testes (art. 8º, § 1º, inciso IV, na redação da Resolução CMN nº 5.274/2025).
 
-<sub>❔ <a href="mailto:grdfreit@gmail.com?subject=Quero%20entender%20o%20impacto%20regulat%C3%B3rio%20na%20minha%20empresa" title="Não sabe o impacto disso na sua empresa? Meu módulo mostra quais controles devem existir e os impactos para o negócio. Fale comigo.">Qual o impacto disso na sua empresa? Fale comigo</a></sub>
+<sub>❔ <a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" title="Não sabe o impacto disso na sua empresa? Meu módulo mostra quais controles devem existir e os impactos para o negócio. Fale comigo.">Qual o impacto disso na sua empresa? Fale comigo</a></sub>
 
 **Capacitação e avaliação das pessoas em segurança:** Resolução CMN nº 4.893/2021, art. 3º, inciso VI, alínea "a": a política de segurança cibernética deve prever "programas de capacitação e de avaliação periódica de pessoal". O teste de phishing é uma das formas de fazer essa avaliação; a norma não cita phishing pelo nome.
 
-<sub>❔ <a href="mailto:grdfreit@gmail.com?subject=Quero%20entender%20o%20impacto%20regulat%C3%B3rio%20na%20minha%20empresa" title="Não sabe o impacto disso na sua empresa? Meu módulo mostra quais controles devem existir e os impactos para o negócio. Fale comigo.">Qual o impacto disso na sua empresa? Fale comigo</a></sub>
+<sub>❔ <a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" title="Não sabe o impacto disso na sua empresa? Meu módulo mostra quais controles devem existir e os impactos para o negócio. Fale comigo.">Qual o impacto disso na sua empresa? Fale comigo</a></sub>
 
 <br>
 
