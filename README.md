@@ -26,8 +26,9 @@ Minha apresentação mudou de endereço, e este link antigo já estava em currí
 
 ### Onde isso está no meu trabalho
 
-- **Continuidade de negócios:** criei o sistema de gestão de continuidade (análise de impacto, planos, testes com evidência e governança). Ela também é um pilar do plano diretor que conduzo e uma das soluções do portfólio.
-- **Testes de phishing:** uso simulações de phishing na conscientização em segurança, para medir e melhorar a reação das pessoas a uma isca. Esta página é a versão inofensiva desse teste.
+- **Continuidade de negócios, desde 2011:** comecei como executor e hoje atuo com a visão de riscos, em ambientes on-premises, em nuvem e híbridos. Criei o sistema de gestão de continuidade (análise de impacto, planos, testes com evidência e governança). Ela também é um pilar do plano diretor que conduzo e uma das soluções do portfólio.
+- **Conscientização e testes de phishing, desde 2011:** já implementei plataformas gamificadas e uso simulações de phishing para medir e melhorar a reação das pessoas a uma isca. Esta página é a versão inofensiva desse teste. A experiência em aculturamento também está nas minhas trilhas de capacitação, com certificado emitido.
+- **Sempre atualizado:** acompanho as tendências e as mudanças de mercado e de tecnologia, e me adapto à realidade de cada empresa.
 
 ### Onde o regulador pede
 
