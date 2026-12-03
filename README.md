@@ -1,5 +1,7 @@
 <img src="docs/placa-manutencao.svg" alt="Atenção: estamos em manutenção, mas você não será impactado.">
 
+<p align="right"><sub>🌐 <b>Português</b> · <a href="https://grdfreitas1991.github.io/solucoes-grc-ia/en/">English</a> · <a href="https://grdfreitas1991.github.io/solucoes-grc-ia/es/">Español</a></sub></p>
+
 <p align="center"><a href="https://github.com/grdfreitas1991/Welcome-"><img src="docs/botao-portfolio.svg" width="360" alt="Ir direto para o portfólio"></a><br><sub>Com pressa? É só clicar. Tem 30 segundos? Abra o presente.</sub></p>
 
 <br>
