@@ -3,798 +3,247 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Gustavo Roberto de Freitas · GRC com IA</title>
-<meta name="description" content="Gustavo Roberto de Freitas: riscos, controles internos, privacidade e IA aplicada. Soluções de GRC com IA e automação.">
-<meta name="theme-color" content="#0E6B73">
+<title>Um presente para você</title>
+<meta name="description" content="Você chegou pelo endereço antigo. Tem um presente para você.">
+<meta name="theme-color" content="#0B1626">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
 <style>
-/* Identidade: papel claro, verde-petróleo, Instrument Sans; textura escura e mira amarela só como detalhe.
-   Tudo o que aparece borrado nesta página é texto de enchimento: o conteúdo real não está no código. */
+/* Esta página não tem formulário, não usa cookies e não envia nada a lugar nenhum. */
 :root{
-  --papel:#F3F5F7;--folha:#FFFFFF;--folha-2:#F6F8FA;--tinta:#0F1B2D;--texto:#273240;--apoio:#5F6B7B;
-  --linha:#E2E6EB;--linha-forte:#C9D0D8;--marca:#0E6B73;--marca-esc:#0A535A;--marca-suave:#E4F1F1;--marca-luz:#7FD3D9;
-  --mira:#F5C518;--ia:#6A4BD8;--ia-suave:#EFEBFF;
-  --ok:#1B6B3E;--ok-fundo:#E4F2E9;--atencao:#8A5A06;--atencao-fundo:#FBF0D4;--critico:#B3261E;--critico-fundo:#FBE6E3;
-  --noite-1:#0B1626;--noite-2:#0E2034;--noite-texto:#B4C2D0;
+  --papel:#F3F5F7;--folha:#FFFFFF;--tinta:#0F1B2D;--texto:#273240;--apoio:#5F6B7B;--linha:#E2E6EB;
+  --marca:#0E6B73;--marca-esc:#0A535A;--marca-luz:#7FD3D9;--mira:#F5C518;--noite-1:#0B1626;--noite-2:#0E2034;--noite-texto:#B4C2D0;
   --ui:"Instrument Sans","Segoe UI",system-ui,-apple-system,Arial,sans-serif;
-  --sombra:0 1px 2px rgba(15,27,45,.05),0 6px 20px -12px rgba(15,27,45,.16);
-  --sombra-alta:0 2px 4px rgba(15,27,45,.06),0 24px 48px -20px rgba(15,27,45,.28);
   color-scheme:light;
 }
 *{box-sizing:border-box}
-[hidden]{display:none !important}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--papel);color:var(--texto);font-family:var(--ui);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
-h1,h2,h3,h4{margin:0;color:var(--tinta);text-wrap:balance;line-height:1.15;letter-spacing:-.02em}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--noite-1);color:var(--texto);font-family:var(--ui);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;color:var(--tinta);line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
 p{margin:0}
 a{color:var(--marca)}
-button{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--marca);outline-offset:2px;border-radius:6px}
-.miolo{max-width:1200px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--marca)}
-.eyebrow::before{content:"";width:26px;height:3px;background:var(--marca);border-radius:2px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--marca);border:1px solid var(--marca);color:#fff;border-radius:10px;padding:10px 18px;font-weight:600;cursor:pointer;text-decoration:none;white-space:nowrap;box-shadow:0 1px 2px rgba(15,27,45,.08),inset 0 1px 0 rgba(255,255,255,.12);transition:background .15s,transform .15s}
-.btn:hover{background:var(--marca-esc)}
-.btn:active{transform:translateY(1px)}
-.btn.ghost{background:var(--folha);color:var(--tinta);border-color:var(--linha-forte)}
-.btn.ghost:hover{background:var(--folha-2)}
-.btn.claro{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.22);color:#fff}
-.btn.claro:hover{background:rgba(255,255,255,.16)}
-.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+img{max-width:100%;height:auto;display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;border:0;transition:transform .15s,background .15s,box-shadow .15s}
+.btn:active{transform:translateY(1px) scale(.99)}
+:focus-visible{outline:2px solid var(--mira);outline-offset:3px;border-radius:12px}
 
-/* topo */
-.topo{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--folha) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
-.topo .miolo{display:flex;align-items:center;gap:18px;height:64px}
-.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tinta)}
-.mono{width:36px;height:36px;border-radius:10px;background:var(--marca);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px;letter-spacing:-.02em;box-shadow:0 4px 12px -4px rgba(14,107,115,.6)}
-.marca b{display:block;font-size:15.5px;line-height:1.1}
-.marca small{display:block;font-size:12px;color:var(--apoio)}
-.topo nav{display:flex;gap:4px;margin-left:auto}
-.topo nav a{padding:7px 12px;border-radius:999px;font-size:14px;font-weight:600;color:var(--apoio);text-decoration:none}
-.topo nav a:hover{background:var(--folha-2);color:var(--tinta)}
+/* ===== topo ===== */
+.topo{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:max(12px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 12px max(16px,env(safe-area-inset-left))}
+.placa{display:inline-flex;align-items:center;gap:0;font-size:13px;font-weight:600;color:#FBE7A1;background:rgba(245,197,24,.10);border:1px solid rgba(245,197,24,.35);border-radius:999px;padding:7px 14px}
+.placa i{margin-right:9px;width:8px;height:8px;border-radius:50%;background:var(--mira);box-shadow:0 0 0 0 rgba(245,197,24,.6);animation:bip 1.8s infinite}
+@keyframes bip{70%{box-shadow:0 0 0 8px rgba(245,197,24,0)}100%{box-shadow:0 0 0 0 rgba(245,197,24,0)}}
+.atalho{font-size:14px;color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);padding:9px 16px;backdrop-filter:blur(6px)}
+.atalho:hover{background:rgba(255,255,255,.16)}
+.atalho svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 
-/* abertura: o mesmo desenho da tela de entrada (painel escuro com textura e mira + folha clara) */
-.abre{padding:28px 0 8px}
-.abre-grade{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);border-radius:22px;overflow:hidden;background:var(--folha);border:1px solid var(--linha);box-shadow:var(--sombra-alta);min-height:500px}
-.vt{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:22px;padding:34px clamp(22px,3.4vw,44px);color:#E6EDF4;
-  background:radial-gradient(80% 60% at 100% 0%,rgba(92,192,199,.22) 0%,transparent 60%),radial-gradient(70% 60% at 0% 100%,rgba(14,107,115,.38) 0%,transparent 65%),linear-gradient(160deg,var(--noite-1) 0%,var(--noite-2) 55%,#0A1726 100%)}
-.vt::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:36px 36px;-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 80%);mask-image:linear-gradient(180deg,#000 0%,transparent 80%)}
-.vt>*{position:relative;z-index:1}
-.vt-tag{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#7FD3D9}
-.vt-tag::before{content:"";width:28px;height:2px;background:#5CC0C7;border-radius:2px}
-.vt-h{font-size:clamp(28px,3vw,42px);line-height:1.06;font-weight:650;letter-spacing:-.03em;color:#fff;max-width:15ch}
-.vt-lead{font-size:15.5px;line-height:1.6;color:var(--noite-texto);max-width:46ch}
-.vt-pilares{list-style:none;margin:auto 0 0;padding:16px 0 0;border-top:1px solid rgba(255,255,255,.12);display:grid;gap:12px;max-width:460px}
-.vt-pilares li{display:flex;gap:12px;align-items:center;font-size:14px;color:#DCE5EE}
-.vt-pilares svg{flex:none;width:32px;height:32px;padding:7px;border-radius:10px;background:rgba(92,192,199,.12);border:1px solid rgba(92,192,199,.28);color:#7FD3D9;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.vt-arte{position:absolute;z-index:0 !important;right:-90px;bottom:-110px;width:440px;height:440px;color:#7FD3D9;pointer-events:none}
-.vt-mira-rota{transform-box:view-box;transform:translate(200px,200px)}
-.vt-mira{transform-box:view-box;transform-origin:0 0;filter:drop-shadow(0 0 6px rgba(245,197,24,.55))}
-.vt-mira-cantos{fill:none;stroke:var(--mira);stroke-width:3;stroke-linecap:square}
-.vt-mira-cruz{fill:none;stroke:var(--mira);stroke-width:1.6;stroke-opacity:.85}
-.vt-mira-centro{fill:var(--mira)}
-@media (prefers-reduced-motion:no-preference){
-  .vt-mira-rota{animation:vt-rota 12s cubic-bezier(.65,0,.35,1) infinite}
-  .vt-mira{animation:vt-trava 3s cubic-bezier(.2,.8,.2,1) infinite}}
-@keyframes vt-rota{0%,12%{transform:translate(200px,200px)}25%,37%{transform:translate(270px,139px)}50%,62%{transform:translate(130px,160px)}75%,87%{transform:translate(200px,50px)}100%{transform:translate(200px,200px)}}
-@keyframes vt-trava{0%,6%{transform:scale(1.9) rotate(45deg);opacity:.35}30%{transform:scale(1) rotate(0);opacity:1}36%{transform:scale(1.12)}42%,100%{transform:scale(1);opacity:1}}
-.abre-lado{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:34px clamp(22px,3.4vw,48px)}
-.abre-lado h1{font-size:clamp(32px,3.6vw,48px);font-weight:700;letter-spacing:-.035em}
- .capa{display:flex;align-items:center;gap:20px}
-.retrato{position:relative;flex:none;width:132px;height:132px;border-radius:50%;overflow:hidden;background:linear-gradient(150deg,var(--marca),var(--marca-esc));box-shadow:0 0 0 4px var(--folha),0 0 0 6px var(--marca-suave),0 18px 36px -18px rgba(14,107,115,.7);display:grid;place-items:center}
-.retrato img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.retrato b{color:#fff;font-size:40px;font-weight:700;letter-spacing:-.03em}
-.retrato::after{content:none;position:absolute;right:12px;bottom:12px;width:14px;height:14px;border-radius:50%;background:var(--mira);box-shadow:0 0 0 3px var(--folha)}
-.capa .eyebrow{margin-bottom:8px}
-.li-cartao{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--texto);border:1px solid var(--linha);background:var(--folha-2);border-radius:14px;padding:10px 14px 10px 10px;max-width:420px;transition:border-color .15s,box-shadow .15s}
-.li-cartao:hover{border-color:var(--marca);box-shadow:0 0 0 3px color-mix(in srgb,var(--marca) 14%,transparent)}
-.li-cartao img{flex:none;width:84px;height:84px;border-radius:9px;background:#fff;border:1px solid var(--linha)}
-.li-cartao small{display:block;font-size:12px;color:var(--apoio)}
-.li-cartao b{display:block;color:var(--tinta);font-size:15.5px}
-.li-cartao em{display:block;font-style:normal;font-size:12.5px;color:var(--marca);word-break:break-all}
-.li-cartao.escuro{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16);color:#DCE5EE;padding:8px 12px 8px 8px}
-.li-cartao.escuro img{width:72px;height:72px}
-.li-cartao.escuro b{color:#fff}.li-cartao.escuro small{color:var(--noite-texto)}
-@media (max-width:560px){.capa{flex-direction:column;align-items:flex-start;gap:14px}.retrato{width:104px;height:104px}}
-.abre-lado .papel{font-size:17px;color:var(--apoio)}
-.abre-lado .bio{font-size:16px;max-width:52ch}
-.acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
-.selos{display:flex;gap:8px;flex-wrap:wrap}
-.selos span{font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--marca-suave);color:var(--marca-esc)}
+/* ===== palco ===== */
+.palco{position:relative;min-height:100svh;display:grid;place-items:center;overflow:hidden;color:#fff;text-align:center;
+  background:radial-gradient(60% 55% at 50% 58%,rgba(14,107,115,.55),rgba(14,107,115,0) 70%),linear-gradient(160deg,var(--noite-1),var(--noite-2) 60%,#0A1726)}
+.palco::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:36px 36px;-webkit-mask-image:radial-gradient(70% 60% at 50% 55%,#000,transparent);mask-image:radial-gradient(70% 60% at 50% 55%,#000,transparent)}
+.cena{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:14px;padding:96px 16px 56px;width:100%;max-width:760px}
+.cena small{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--marca-luz)}
+.cena h1{color:#fff;font-size:clamp(34px,6.2vw,64px);letter-spacing:-.035em}
+.cena .sub{color:var(--noite-texto);font-size:clamp(15px,2.2vw,18px);max-width:520px}
 
-/* seções */
-section.bloco{padding:64px 0 8px}
-.cab{display:flex;flex-direction:column;gap:10px;margin-bottom:24px;max-width:760px}
-.cab h2{font-size:clamp(26px,2.8vw,36px);font-weight:650}
-.cab p{color:var(--apoio);font-size:16.5px}
-
-/* ======== a experiência (teaser) ======== */
-.exp{display:grid;grid-template-columns:minmax(250px,320px) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:start}
-.exp>*{min-width:0}
-.narr{position:sticky;top:88px;display:flex;flex-direction:column;gap:12px}
-.passos{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;counter-reset:p}
-.passos li{display:grid;grid-template-columns:26px minmax(0,1fr);column-gap:10px;padding:10px;border-radius:11px;border:1px solid transparent;cursor:pointer;transition:background .15s,border-color .15s}
-.passos li:hover,.passos li.on{background:var(--folha);border-color:var(--linha);box-shadow:var(--sombra)}
-.passos li::before{grid-row:1/span 2;counter-increment:p;content:counter(p);width:24px;height:24px;border-radius:7px;background:var(--mira);color:var(--tinta);font-weight:700;font-size:12.5px;display:grid;place-items:center;box-shadow:0 0 0 1px rgba(15,27,45,.12)}
-.passos li.feito::before{content:"✓";background:var(--marca);color:#fff}
-.passos li.trava::before{content:"";background:var(--tinta) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F5C518' stroke-width='2.4' stroke-linecap='round'%3E%3Crect x='5' y='11' width='14' height='9' rx='2'/%3E%3Cpath d='M8 11V8a4 4 0 0 1 8 0v3'/%3E%3C/svg%3E") center/14px no-repeat}
-.passos b{grid-column:2;color:var(--tinta);font-size:14.5px}
-.passos span{grid-column:2;font-size:13.5px;color:var(--apoio);line-height:1.45}
-.medidor{background:var(--folha);border:1px solid var(--linha);border-radius:12px;padding:12px 14px;font-size:13px;color:var(--apoio)}
-.medidor b{color:var(--tinta)}
-.medidor .barra{height:6px;border-radius:99px;background:var(--linha);margin-top:8px;overflow:hidden}
-.medidor .barra i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--marca),var(--marca-luz));transition:width .6s ease}
-
-.app{position:relative;display:grid;grid-template-columns:60px minmax(0,1fr);background:var(--papel);border:1px solid var(--linha-forte);border-radius:16px;overflow:hidden;box-shadow:var(--sombra-alta)}
-.janela{grid-column:1/-1;display:flex;align-items:center;gap:7px;padding:9px 14px;background:var(--folha);border-bottom:1px solid var(--linha);font-size:12px;color:var(--apoio)}
-.janela i{width:10px;height:10px;border-radius:50%;background:var(--linha-forte)}
-.janela span{margin-left:8px;padding:3px 10px;background:var(--folha-2);border-radius:6px;flex:1;max-width:320px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.janela em{margin-left:auto;font-style:normal;font-weight:600;color:var(--atencao);background:var(--atencao-fundo);padding:2px 8px;border-radius:6px;white-space:nowrap}
-.lado{background:var(--folha);border-right:1px solid var(--linha);display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 0}
-.lado button{width:40px;height:40px;display:grid;place-items:center;border-radius:10px;border:0;background:none;cursor:pointer;position:relative}
-.lado button:hover{background:var(--folha-2)}
-.lado button.on{background:var(--marca-suave)}
-.lado svg{width:21px;height:21px;fill:none;stroke:var(--apoio);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.lado button.on svg{stroke:var(--marca)}
-.lado button.tr::after{content:"";position:absolute;right:4px;bottom:4px;width:11px;height:11px;border-radius:4px;background:var(--tinta) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F5C518' stroke-width='3' stroke-linecap='round'%3E%3Crect x='5' y='11' width='14' height='9' rx='2'/%3E%3Cpath d='M8 11V8a4 4 0 0 1 8 0v3'/%3E%3C/svg%3E") center/8px no-repeat}
-.corpo{min-width:0;padding:16px clamp(12px,2vw,22px) 20px;position:relative}
-.corpo-topo{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
-.corpo-topo h3{font-size:19px}
-.corpo-topo .pill{margin-left:auto}
-.pill{display:inline-flex;align-items:center;gap:6px;border-radius:7px;padding:3px 9px;font-size:12.5px;font-weight:600;background:var(--folha-2);border:1px solid var(--linha);white-space:nowrap}
-.pill.ia{background:var(--ia-suave);color:var(--ia);border-color:color-mix(in srgb,var(--ia) 30%,transparent)}
-.pill.cr{background:var(--critico-fundo);color:var(--critico);border-color:transparent}
-.pill.at{background:var(--atencao-fundo);color:var(--atencao);border-color:transparent}
-.pill.ok{background:var(--ok-fundo);color:var(--ok);border-color:transparent}
-.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--folha);border:1px solid var(--linha);border-radius:14px;margin-bottom:14px;overflow:hidden}
-.kpis div{padding:12px 14px;border-right:1px solid var(--linha)}
-.kpis div:last-child{border-right:0}
-.kpis small{display:block;font-size:12px;color:var(--apoio)}
-.kpis b{display:block;font-size:26px;font-weight:700;color:var(--tinta);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.kpis b.cr{color:var(--critico)}.kpis b.ok{color:var(--ok)}
-.duas{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px}
-.card{background:var(--folha);border:1px solid var(--linha);border-radius:14px;padding:16px;box-shadow:var(--sombra);min-width:0}
-.card h4{font-size:14.5px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
-.mapa{display:grid;grid-template-columns:22px repeat(5,minmax(0,1fr));grid-template-rows:repeat(5,minmax(44px,1fr)) 22px;gap:5px}
-.mapa .eixo{font-size:11px;color:var(--apoio);display:grid;place-items:center}
-.mapa .ey{grid-column:1;grid-row:1/span 5;writing-mode:vertical-rl;transform:rotate(180deg)}
-.mapa .ex{grid-column:2/span 5;grid-row:6}
-.cel{border:0;border-radius:8px;cursor:pointer;font-weight:700;font-size:15px;color:var(--tinta);position:relative;transition:transform .15s,box-shadow .15s;font-variant-numeric:tabular-nums}
-.cel:hover{transform:scale(1.05);z-index:2;box-shadow:0 6px 16px -6px rgba(15,27,45,.35)}
-.cel.n1{background:#CFE8D8}.cel.n2{background:#F7E1A6}.cel.n3{background:#F6CBA3}.cel.n4{background:#F2B9B1}
-.cel.sel{outline:3px solid var(--tinta);outline-offset:1px}
-.cel.vazia{cursor:default;color:transparent}
-.cel.vazia:hover{transform:none;box-shadow:none}
-.lista{display:flex;flex-direction:column;gap:8px}
-.risco{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--linha);border-radius:11px;background:var(--folha);cursor:pointer;text-align:left;width:100%}
-.risco:hover,.risco.sel{border-color:var(--marca);box-shadow:0 0 0 3px color-mix(in srgb,var(--marca) 14%,transparent)}
-.risco code{font:600 12px var(--ui);color:var(--apoio);background:var(--folha-2);border-radius:6px;padding:2px 7px}
-.risco b{font-size:14px;color:var(--tinta);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.dica-vazia{font-size:13.5px;color:var(--apoio);padding:18px;border:1px dashed var(--linha-forte);border-radius:12px;text-align:center}
-.det{margin-top:14px}
-.det-cab{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
-.det-cab h4{margin:0;font-size:16px}
-.campos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
-.campos div{background:var(--folha-2);border:1px solid var(--linha);border-radius:10px;padding:8px 10px}
-.campos small{display:block;font-size:11.5px;color:var(--apoio)}
-.campos b{font-size:14px;color:var(--tinta)}
-.analise{border:1px solid color-mix(in srgb,var(--ia) 35%,var(--linha));background:linear-gradient(180deg,#FBFAFF,#fff);border-radius:12px;padding:14px;position:relative;overflow:hidden;min-height:150px}
-.etapas{display:flex;flex-direction:column;gap:6px;margin-bottom:10px}
-.etapas div{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--apoio);opacity:.45;transition:opacity .3s}
-.etapas div.on{opacity:1;color:var(--tinta)}
-.etapas div i{width:16px;height:16px;border-radius:50%;border:2px solid var(--linha-forte);flex:none}
-.etapas div.on i{border-color:var(--ia);border-top-color:transparent;animation:gira .8s linear infinite}
-.etapas div.ok i{border-color:var(--ok);background:var(--ok);animation:none;box-shadow:inset 0 0 0 3px #fff}
+.caixa{position:relative;width:min(72vw,340px);aspect-ratio:1;margin:18px 0 6px;cursor:pointer;border:0;background:none;padding:0;-webkit-tap-highlight-color:transparent}
+.raios{pointer-events:none;position:absolute;inset:-38%;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(245,197,24,.16) 0 7deg,transparent 7deg 22deg);-webkit-mask-image:radial-gradient(circle,#000 18%,transparent 62%);mask-image:radial-gradient(circle,#000 18%,transparent 62%);animation:gira 26s linear infinite}
+.halo{pointer-events:none;position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle,rgba(245,197,24,.35),rgba(245,197,24,0) 62%);animation:pulsa 2.8s ease-in-out infinite}
+.caixa svg{position:relative;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45))}
+.flutua{animation:respira 3.2s ease-in-out infinite;transform-origin:50% 90%;transform-box:fill-box}
+.tampa{transform-box:fill-box;transform-origin:50% 100%;animation:espia 4.6s ease-in-out infinite}
+.fresta{opacity:0;animation:fresta 4.6s ease-in-out infinite}
+.laco{transform-box:fill-box;transform-origin:50% 100%;animation:balanca 3.2s ease-in-out infinite}
+.faisca{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--mira);box-shadow:0 0 12px 3px rgba(245,197,24,.7);opacity:0;animation:brilha 2.6s ease-in-out infinite}
+.faisca:nth-child(1){left:8%;top:22%}.faisca:nth-child(2){right:6%;top:14%;animation-delay:.7s}.faisca:nth-child(3){right:2%;bottom:30%;animation-delay:1.3s;width:4px;height:4px}.faisca:nth-child(4){left:3%;bottom:18%;animation-delay:1.9s;width:4px;height:4px}.faisca:nth-child(5){left:46%;top:-4%;animation-delay:1s}
 @keyframes gira{to{transform:rotate(360deg)}}
-.texto-ia{font-size:14.5px;line-height:1.6;color:var(--texto);min-height:24px}
-.texto-ia .cursor{display:inline-block;width:8px;height:16px;background:var(--ia);vertical-align:-2px;margin-left:2px;animation:pisca 1s steps(1) infinite}
-@keyframes pisca{50%{opacity:0}}
-.oculto{filter:blur(6px);user-select:none;-webkit-user-select:none;pointer-events:none;color:var(--texto)}
-.oculto p{margin-top:8px}
-.oculto .ln{display:flex;gap:8px;margin-top:8px}
-.oculto .ln span{padding:4px 10px;border-radius:7px;background:var(--marca-suave);font-size:13px}
+@keyframes pulsa{50%{transform:scale(1.12);opacity:.75}}
+@keyframes respira{50%{transform:translateY(-10px) scale(1.02)}}
+@keyframes espia{0%,62%,100%{transform:none}70%{transform:translateY(-14px) rotate(-3deg)}76%{transform:translateY(-4px) rotate(1.5deg)}82%{transform:translateY(-10px) rotate(-1deg)}90%{transform:none}}
+@keyframes fresta{0%,62%,92%,100%{opacity:0}70%,84%{opacity:1}}
+@keyframes balanca{50%{transform:rotate(3deg)}}
+@keyframes brilha{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1.2)}}
 
-/* cadeado: o convite */
-.reserva{position:relative;margin-top:4px}
-.cadeado{position:absolute;inset:0;display:grid;place-items:center;padding:16px;background:linear-gradient(180deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.5) 40%,rgba(255,255,255,.8) 100%);opacity:0;pointer-events:none;transition:opacity .5s}
-.cadeado.on{opacity:1;pointer-events:auto}
-.convite{max-width:420px;text-align:center;background:var(--tinta);color:#E6EDF4;border-radius:16px;padding:20px 20px 18px;box-shadow:var(--sombra-alta);position:relative;overflow:hidden}
-.convite::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:28px 28px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%);pointer-events:none}
-.convite>*{position:relative}
-.convite .ic{width:44px;height:44px;margin:0 auto 10px;border-radius:12px;display:grid;place-items:center;background:rgba(245,197,24,.12);border:1px solid rgba(245,197,24,.4)}
-.convite .ic svg{width:22px;height:22px;fill:none;stroke:var(--mira);stroke-width:2;stroke-linecap:round}
-.convite h4{color:#fff;font-size:17px;margin-bottom:6px}
-.convite p{font-size:14px;color:var(--noite-texto);margin-bottom:14px}
-.convite .acoes{justify-content:center}
-.convite .btn{padding:8px 14px;font-size:14px}
+.abrir{position:relative;z-index:2;font-size:17px;color:var(--tinta);background:var(--mira);padding:15px 30px;box-shadow:0 0 0 0 rgba(245,197,24,.55),0 14px 30px -12px rgba(245,197,24,.7);animation:chama 2.2s infinite}
+.abrir:hover{background:#FFD43B}
+.abrir svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+@keyframes chama{70%{box-shadow:0 0 0 14px rgba(245,197,24,0),0 14px 30px -12px rgba(245,197,24,.7)}100%{box-shadow:0 0 0 0 rgba(245,197,24,0),0 14px 30px -12px rgba(245,197,24,.7)}}
+.dica{font-size:13px;color:var(--noite-texto);opacity:.8}
 
-/* parâmetros da empresa (borrados) */
-.param{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.param div{border:1px solid var(--linha);border-radius:10px;padding:10px;background:var(--folha-2)}
-.param small{display:block;font-size:11.5px;color:var(--apoio)}
-.param b{font-size:14px;color:var(--tinta)}
-.param .barra{height:6px;border-radius:99px;background:var(--linha);margin-top:6px}
-.param .barra i{display:block;height:100%;border-radius:99px;background:var(--marca)}
-.borra{position:relative}
-.borra>.oculto{filter:blur(5px)}
-.borra-selo{position:absolute;inset:0;display:grid;place-items:center}
-.borra-selo span{display:inline-flex;align-items:center;gap:8px;background:var(--folha);border:1px solid var(--linha-forte);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600;color:var(--tinta);box-shadow:var(--sombra)}
-.borra-selo svg{width:15px;height:15px;fill:none;stroke:var(--marca);stroke-width:2.2;stroke-linecap:round}
+/* abrindo */
+.abrindo .flutua{animation:treme .5s ease-in-out}
+.abrindo .tampa{animation:voa .9s .45s cubic-bezier(.2,.7,.2,1) forwards}
+.abrindo .fresta{animation:none;opacity:1;transition:opacity .2s .4s}
+.abrindo .raios{animation:gira 3s linear infinite;inset:-80%;transition:inset .8s}
+@keyframes treme{20%{transform:rotate(-5deg)}40%{transform:rotate(5deg)}60%{transform:rotate(-3deg)}80%{transform:rotate(2deg)}}
+@keyframes voa{to{transform:translateY(-260px) rotate(-24deg);opacity:0}}
+.flash{position:fixed;inset:0;z-index:50;pointer-events:none;opacity:0;background:radial-gradient(circle at 50% 55%,#fff 0,#FFF7D6 35%,#fff 70%)}
+.flash.vai{animation:flash 1.3s ease-out forwards}
+@keyframes flash{0%{opacity:0}22%{opacity:1}100%{opacity:0}}
 
-/* modal de contato */
-.modal{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:16px;background:rgba(11,22,38,.55);backdrop-filter:blur(4px)}
-.modal .convite{max-width:460px;padding:26px 24px 22px}
-.modal .fechar{position:absolute;top:10px;right:10px;border:0;background:rgba(255,255,255,.08);color:#fff;width:32px;height:32px;border-radius:9px;cursor:pointer;font-size:18px;line-height:1}
+/* ===== revelação ===== */
+.revela{background:var(--papel);display:none}
+.aberto .revela{display:block}
+.aberto .palco{display:none}
+.aberto .revela{padding-top:64px}
+.aberto .topo{background:rgba(11,22,38,.94);backdrop-filter:blur(8px)}
+.miolo{max-width:820px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left))}
+.aparece{opacity:0;transform:translateY(18px)}
+.aberto .aparece{animation:sobe .7s cubic-bezier(.2,.8,.2,1) forwards}
+.aberto .aparece:nth-child(2){animation-delay:.12s}.aberto .aparece:nth-child(3){animation-delay:.24s}.aberto .aparece:nth-child(4){animation-delay:.36s}
+@keyframes sobe{to{opacity:1;transform:none}}
+.bloco{padding:56px 0 0}
+.selo{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#1B6B3E;background:#E4F2E9;border-radius:999px;padding:6px 12px}
+.virada h2{font-size:clamp(28px,4.6vw,44px);margin:14px 0 10px}
+.virada p{font-size:18px;color:var(--apoio)}
+.verso{margin:28px auto 0;text-align:center;font-style:italic;color:var(--apoio);font-size:15px;max-width:560px}
+.verso cite{display:block;font-style:normal;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--marca);margin-top:6px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--marca);margin-bottom:10px}
+.eyebrow::before{content:"";width:26px;height:3px;background:var(--marca);border-radius:2px}
+.bloco h3{font-size:26px;margin-bottom:12px}
+.bloco p+p{margin-top:12px}
+.figura{margin-top:20px;border-radius:16px;overflow:hidden}
+.lista{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.lista li{background:var(--folha);border:1px solid var(--linha);border-radius:14px;padding:16px 18px}
+.lista b{color:var(--tinta)}
+.norma{background:var(--folha);border:1px solid var(--linha);border-radius:14px;padding:16px 18px}
+.norma+.norma{margin-top:12px}
+.norma b{color:var(--tinta)}
+.duvida{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font-size:13px;font-weight:600;text-decoration:none;color:var(--marca);background:#E4F1F1;border-radius:999px;padding:4px 11px}
+.duvida:hover{background:#D3EAEA}
+.fecho-frase{margin-top:48px;padding:26px 24px;border-radius:18px;background:linear-gradient(160deg,var(--noite-1),var(--noite-2));color:#fff;font-size:clamp(19px,2.8vw,24px);font-weight:700;letter-spacing:-.01em;line-height:1.35;text-align:center}
+.fecho-frase span{color:var(--mira)}
+.ir{margin:32px auto 0;display:flex;justify-content:center}
+.ir .btn{font-size:17px;color:#fff;background:var(--marca);padding:15px 28px;box-shadow:0 14px 30px -14px rgba(14,107,115,.8)}
+.ir .btn:hover{background:var(--marca-esc)}
+.ir svg{width:18px;height:18px;fill:none;stroke:var(--mira);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.quem{padding:56px 0 64px;text-align:center}
+.quem .fotos{display:flex;justify-content:center;gap:18px;margin-bottom:14px}
+.quem .fotos img{width:112px;height:112px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 8px 20px -10px rgba(15,27,45,.4)}
+.quem .fotos img.qr{border-radius:14px;background:#fff;padding:6px}
+.quem h3{font-size:20px}
+.quem p{color:var(--apoio);font-size:14.5px;margin-top:4px}
+.privado{font-size:12.5px;color:var(--apoio);margin-top:18px;opacity:.85}
 
-/* mira que acompanha os passos */
-#mira{position:fixed;z-index:35;pointer-events:none;opacity:0;transition:left .45s cubic-bezier(.45,0,.2,1),top .45s cubic-bezier(.45,0,.2,1),width .45s,height .45s,opacity .25s}
-#mira.on{opacity:1}
-#mira i{position:absolute;width:16px;height:16px;border:3px solid var(--mira);filter:drop-shadow(0 0 1px rgba(15,27,45,.7)) drop-shadow(0 0 6px rgba(245,197,24,.6))}
-#mira i:nth-child(1){left:-6px;top:-6px;border-right:0;border-bottom:0}
-#mira i:nth-child(2){right:-6px;top:-6px;border-left:0;border-bottom:0}
-#mira i:nth-child(3){left:-6px;bottom:-6px;border-right:0;border-top:0}
-#mira i:nth-child(4){right:-6px;bottom:-6px;border-left:0;border-top:0}
-
-/* plano diretor e frentes */
-.ciclos{margin-bottom:18px}
-.ciclos-tit{font-size:15px;margin-bottom:10px;color:var(--apoio)}
-.ciclos-tit b{color:var(--tinta)}
-.ciclos-grade{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:12px}
-.ciclo{position:relative;border-radius:16px;padding:18px;text-align:left;border:1px solid var(--linha);background:var(--folha);box-shadow:var(--sombra);min-width:0;overflow:hidden}
-.ciclo.atual{background:linear-gradient(160deg,var(--noite-1),var(--noite-2));color:#DCE5EE;border-color:transparent}
-.ciclo.atual::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:28px 28px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%)}
-.ciclo.atual>*{position:relative}
-.ciclo.atual h3{color:#fff;font-size:21px;margin:8px 0 6px}
-.ciclo.atual p{color:var(--noite-texto);font-size:14.5px}
-.ciclo-tag{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#7FD3D9}
-.ciclo-tag i{width:8px;height:8px;border-radius:50%;background:var(--mira);box-shadow:0 0 0 4px rgba(245,197,24,.2)}
-@media (prefers-reduced-motion:no-preference){.ciclo-tag i{animation:pulsa 1.8s ease-in-out infinite}@keyframes pulsa{50%{box-shadow:0 0 0 7px rgba(245,197,24,0)}}}
-.reservado{cursor:pointer;font:inherit;color:inherit}
-.reservado .oculto{display:flex;flex-direction:column;gap:6px;filter:blur(6px)}
-.reservado .oculto .h3{font-size:19px;color:var(--tinta)}
-.reservado .oculto .p,.reservado .oculto span{font-size:14px}
-.trava-selo{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--tinta);background:rgba(255,255,255,.35);transition:background .2s}
-.trava-selo svg{width:30px;height:30px;padding:7px;border-radius:9px;background:var(--tinta);fill:none;stroke:var(--mira);stroke-width:2.2;stroke-linecap:round}
-.reservado:hover .trava-selo{background:rgba(228,241,241,.7)}
-.reservado:hover .trava-selo::after{content:"Saiba mais";font-weight:700;color:var(--marca)}
-.metodo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start}
-.metodo .card{padding:18px}
-.metodo h4{font-size:16px;margin-bottom:12px}
-.passo-abas{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
-.passo-abas button{border:1px solid var(--linha-forte);background:var(--folha);border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:600;cursor:pointer;color:var(--texto)}
-.passo-abas button[aria-selected="true"]{background:var(--marca);border-color:var(--marca);color:#fff}
-.passo-corpo{display:grid;gap:10px}
-.passo-corpo div{border:1px solid var(--linha);border-radius:12px;padding:12px 14px;background:var(--folha-2)}
-.passo-corpo small{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--marca);margin-bottom:3px}
-.passo-corpo .sai{background:var(--marca-suave);border-color:transparent}
-@media (prefers-reduced-motion:no-preference){.passo-corpo.troca{animation:entra .35s cubic-bezier(.2,.8,.2,1)}@keyframes entra{from{opacity:0;transform:translateY(6px)}}}
-.passo-prog{height:4px;border-radius:99px;background:var(--linha);margin-top:12px;overflow:hidden}
-.passo-prog i{display:block;height:100%;background:linear-gradient(90deg,var(--marca),var(--marca-luz));transition:width .4s}
-.figuras img{width:100%;height:auto;display:block;margin-top:10px}
-.seg{display:inline-flex;flex-wrap:wrap;background:var(--folha-2);border:1px solid var(--linha);border-radius:11px;padding:3px;gap:3px}
-.seg button{border:0;background:none;border-radius:8px;padding:6px 12px;font-size:13px;font-weight:600;color:var(--texto);cursor:pointer}
-.seg button.on{background:var(--marca);color:#fff}
-.entregas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}
-.entregas div{background:var(--folha);border:1px solid var(--linha);border-top:3px solid var(--marca);border-radius:12px;padding:12px 14px}
-.entregas b{display:block;color:var(--tinta);font-size:14.5px}
-.entregas span{font-size:13.5px;color:var(--apoio)}
-.nota-conf{font-size:13px;color:var(--apoio);margin-top:12px}
-.frentes{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:14px;align-items:start}
-.frentes .card{padding:20px;display:flex;flex-direction:column;gap:12px}
-.frentes h3{font-size:19px}
-.frentes p{font-size:15px}
-.anos{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:8px}
-.ano{position:relative;border:1px solid var(--linha);border-radius:12px;padding:10px 12px;background:var(--folha-2);text-align:left;min-width:0;overflow:hidden}
-.ano.atual{background:var(--marca-suave);border-color:color-mix(in srgb,var(--marca) 30%,transparent)}
-.ano small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--marca)}
-.ano b{display:block;color:var(--tinta);font-size:14.5px}
-.ano span{font-size:13px;color:var(--apoio)}
-.ano .trava-selo{font-size:12.5px}
-.ano .trava-selo svg{width:26px;height:26px;padding:6px}
-.trilha{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:t}
-.trilha li{position:relative;display:grid;grid-template-columns:28px minmax(0,1fr);column-gap:10px;padding:0 0 10px}
-.trilha li::before{counter-increment:t;content:counter(t);grid-row:1/span 2;width:26px;height:26px;border-radius:50%;background:var(--folha);border:2px solid var(--marca);color:var(--marca);font-weight:700;font-size:12.5px;display:grid;place-items:center;z-index:1}
-.trilha li:not(:last-child)::after{content:"";position:absolute;left:12px;top:26px;bottom:0;width:2px;background:var(--linha)}
-.trilha li:last-child::before{background:var(--marca);color:#fff}
-.trilha b{grid-column:2;color:var(--tinta);font-size:14.5px}
-.trilha span{grid-column:2;font-size:13.5px;color:var(--apoio)}
-.regs{font-size:12.5px;color:var(--apoio);border-top:1px solid var(--linha);padding-top:10px}
-.regs b{color:var(--texto)}
-.blocos4{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
-.blocos4 li{border:1px solid var(--linha);border-radius:12px;padding:12px;background:var(--folha-2)}
-.blocos4 b{display:block;color:var(--tinta);font-size:14.5px}
-.blocos4 span{font-size:13.5px;color:var(--apoio)}
-@media (max-width:980px){.metodo,.frentes{grid-template-columns:minmax(0,1fr)}.entregas{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:760px){.ciclos-grade,.anos{grid-template-columns:minmax(0,1fr)}.reservado,.ano.reservado{min-height:92px}.entregas,.blocos4{grid-template-columns:minmax(0,1fr)}}
-
-/* soluções */
-.sol{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
-.sol article{background:var(--folha);border:1px solid var(--linha);border-radius:16px;padding:18px;box-shadow:var(--sombra);display:flex;flex-direction:column;gap:8px}
-.sol h3{font-size:17.5px}
-.sol .para{font-size:12.5px;font-weight:600;color:var(--marca-esc);background:var(--marca-suave);border-radius:7px;padding:3px 9px;align-self:flex-start}
-.sol p{font-size:14.5px;color:var(--apoio)}
-.sol ul{margin:2px 0 0;padding-left:18px;font-size:14px}
-.sol .regs{font-size:12.5px;color:var(--apoio);border-top:1px solid var(--linha);padding-top:8px;margin-top:auto}
-.sol .regs b{color:var(--texto)}
-.sol img{width:100%;height:auto;border-radius:10px;border:1px solid var(--linha);background:var(--papel)}
-
-.agenda{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:4px}
-.pronto{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;color:var(--ok);background:var(--ok-fundo);border-radius:999px;padding:4px 10px}
-.pronto i{width:7px;height:7px;border-radius:50%;background:var(--ok)}
-.agenda .btn{padding:8px 14px;font-size:14px}
-/* destaques */
-.dest{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:center}
-.dest .card{padding:12px}
-.dest img{width:100%;height:auto;display:block}
-.constroi{list-style:none;padding:0;margin:0;display:grid;gap:10px}
-.constroi li{display:flex;gap:12px;align-items:flex-start;background:var(--folha);border:1px solid var(--linha);border-radius:12px;padding:12px 14px}
-.constroi svg{flex:none;width:30px;height:30px;padding:6px;border-radius:9px;background:var(--marca-suave);fill:none;stroke:var(--marca);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-
-/* fecho */
-.fecho{margin:64px 0 0;padding:44px 0 40px;color:#E6EDF4;position:relative;overflow:hidden;
-  background:radial-gradient(60% 80% at 100% 0%,rgba(92,192,199,.18),transparent 60%),linear-gradient(160deg,var(--noite-1),var(--noite-2))}
-.fecho::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:36px 36px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 90%);mask-image:linear-gradient(180deg,#000,transparent 90%)}
-.fecho .miolo{position:relative;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:end}
-.fecho h2{color:#fff;font-size:clamp(26px,2.8vw,36px)}
-.fecho p{color:var(--noite-texto);margin-top:10px}
-.fecho .acoes{justify-content:flex-end;align-items:center}
-.direitos{font-size:12.5px;color:#8696A7;margin-top:28px;border-top:1px solid rgba(255,255,255,.1);padding-top:14px;grid-column:1/-1}
-
-@media (max-width:980px){
-  .abre-grade,.exp,.dest,.fecho .miolo{grid-template-columns:minmax(0,1fr)}
-  .narr{position:static}
-  .vt{min-height:300px}.vt-pilares{display:none}.vt-arte{width:260px;height:260px;right:-60px;bottom:-60px}
-  .fecho .acoes{justify-content:flex-start}
-}
-@media (max-width:760px){
-  .topo nav{display:none}
-  .app{grid-template-columns:minmax(0,1fr)}
-  .lado{flex-direction:row;justify-content:center;border-right:0;border-bottom:1px solid var(--linha);padding:6px}
-  .duas,.campos,.param{grid-template-columns:minmax(0,1fr)}
-  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .kpis div:nth-child(2){border-right:0}
-  .kpis div:nth-child(-n+2){border-bottom:1px solid var(--linha)}
-  .janela span{display:none}
-  .marca small{display:none}
-}
-@media (prefers-reduced-motion:reduce){*{transition:none !important;animation:none !important}html{scroll-behavior:auto}}
+@media (max-width:560px){.placa{font-size:12px;padding:6px 11px}.placa .longo{display:none}.atalho{padding:8px 13px;font-size:13px}.raios{inset:-28%}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none !important;transition:none !important}.aparece{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-
 <header class="topo">
-  <div class="miolo">
-    <a class="marca" href="#inicio"><span class="mono" aria-hidden="true">GF</span><span><b>Gustavo Roberto de Freitas</b><small>GRC com IA e automação</small></span></a>
-    <nav aria-label="Seções"><a href="#plano">Plano diretor</a><a href="#frentes">Frentes</a><a href="#experiencia">Experimente</a><a href="#solucoes">Soluções</a><a href="#destaques">Destaques</a><a href="#contato">Contato</a></nav>
-    <a class="btn" href="#contato" data-contato>Falar comigo</a>
-  </div>
+  <span class="placa"><i></i>Em manutenção<span class="longo">, mas você não será impactado</span></span>
+  <a class="btn atalho" href="https://github.com/grdfreitas1991/Welcome-">Ir direto para o portfólio<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 </header>
 
-<main id="inicio">
-<div class="miolo abre">
-  <div class="abre-grade">
-    <aside class="vt">
-      <p class="vt-tag">Governança, riscos e conformidade</p>
-      <p class="vt-h">Riscos, controles e conformidade, com método e com IA.</p>
-      <p class="vt-lead">O método que uso e as soluções que desenvolvi de forma independente.</p>
-      <ul class="vt-pilares">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 20 6v6c0 4.6-3.3 7.9-8 9-4.7-1.1-8-4.4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>Segurança desde o desenho</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Privacidade por padrão</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3.2"/><path d="M5.5 20c.8-3.6 3.4-5.6 6.5-5.6s5.7 2 6.5 5.6"/></svg>IA com governança</li>
+<main id="pagina">
+<section class="palco" aria-labelledby="tit">
+  <div class="cena">
+    <small>Você chegou pelo endereço antigo</small>
+    <h1 id="tit">Tem um presente para você</h1>
+    <p class="sub">E isso é de propósito. Leva 30 segundos.</p>
+    <button class="caixa" type="button" id="caixa" aria-label="Abrir o presente">
+      <span class="raios" aria-hidden="true"></span><span class="halo" aria-hidden="true"></span>
+      <span aria-hidden="true"><i class="faisca"></i><i class="faisca"></i><i class="faisca"></i><i class="faisca"></i><i class="faisca"></i></span>
+      <svg viewBox="0 0 300 300" aria-hidden="true">
+        <defs>
+          <linearGradient id="cx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14929B"/><stop offset="1" stop-color="#0A535A"/></linearGradient>
+          <linearGradient id="tp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1AA6AF"/><stop offset="1" stop-color="#0E7A83"/></linearGradient>
+          <linearGradient id="fi" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E0AE0C"/><stop offset=".5" stop-color="#FFD84A"/><stop offset="1" stop-color="#E0AE0C"/></linearGradient>
+          <radialGradient id="lz" cx=".5" cy="1" r=".9"><stop offset="0" stop-color="#FFF6C9"/><stop offset="1" stop-color="#FFF6C9" stop-opacity="0"/></radialGradient>
+        </defs>
+        <g class="flutua">
+          <ellipse cx="150" cy="282" rx="96" ry="10" fill="#000" opacity=".28"/>
+          <path class="fresta" d="M60 132 L240 132 L300 40 L0 40 Z" fill="url(#lz)" opacity="0"/>
+          <rect x="62" y="132" width="176" height="146" rx="10" fill="url(#cx)"/>
+          <rect x="62" y="132" width="176" height="14" fill="#06393E" opacity=".35"/>
+          <rect x="136" y="132" width="28" height="146" fill="url(#fi)"/>
+          <path d="M62 200h176" stroke="#fff" stroke-opacity=".06" stroke-width="40"/>
+          <g class="tampa">
+            <rect x="50" y="96" width="200" height="42" rx="9" fill="url(#tp)"/>
+            <rect x="134" y="96" width="32" height="42" fill="url(#fi)"/>
+            <rect x="50" y="96" width="200" height="8" rx="4" fill="#fff" opacity=".18"/>
+            <g class="laco">
+              <path d="M150 96c-18-40-70-54-76-24-5 24 40 27 76 24z" fill="#F5C518" stroke="#C99A08" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M150 96c18-40 70-54 76-24 5 24-40 27-76 24z" fill="#F5C518" stroke="#C99A08" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M146 96l-16 34M154 96l16 34" stroke="#E0AE0C" stroke-width="9" stroke-linecap="round"/>
+              <circle cx="150" cy="94" r="12" fill="#FFD84A" stroke="#C99A08" stroke-width="3"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </button>
+    <button class="btn abrir" type="button" id="abrir"><svg viewBox="0 0 24 24"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>Abrir o presente</button>
+    <p class="dica">Ou toque na caixa.</p>
+  </div>
+</section>
+
+<section class="revela" id="presente" aria-live="polite">
+  <div class="miolo">
+    <div class="bloco virada">
+      <span class="selo aparece">✓ Nada foi coletado</span>
+      <h2 class="aparece">Fique tranquilo: era uma demonstração.</h2>
+      <p class="aparece">Um phishing do bem. Esta página não tem formulário, não pede senha e não registra quem passa por aqui. A isca foi só o presente.</p>
+      <p class="verso aparece">“O prudente percebe o perigo e busca refúgio; o inexperiente segue adiante e sofre as consequências.”<cite>Provérbios 22:3 · NVI</cite></p>
+    </div>
+
+    <div class="bloco">
+      <span class="eyebrow">Por que fiz isso</span>
+      <h3>Uma mudança tratada como risco</h3>
+      <p>Minha apresentação mudou de endereço, e este link antigo já estava em currículos que eu tinha enviado. Sem um plano, ele quebraria e o meu processo principal, <b>me apresentar</b>, pararia. Então mapeei o impacto e deixei este caminho pronto antes de mudar.</p>
+      <img class="figura" src="continuidade.svg" alt="Link antigo, contingência e Welcome: continuidade de negócios na prática" width="1200" height="250">
+    </div>
+
+    <div class="bloco">
+      <span class="eyebrow">Onde isso está no meu trabalho</span>
+      <ul class="lista">
+        <li><b>Continuidade de negócios, desde 2011.</b> Comecei como executor e hoje atuo com a visão de riscos, em ambientes on-premises, em nuvem e híbridos. Criei o sistema de gestão de continuidade (análise de impacto, planos, testes com evidência e governança). Ela também é um pilar do plano diretor que conduzo e uma das soluções do portfólio.</li>
+        <li><b>Conscientização e testes de phishing, desde 2011.</b> Já implementei plataformas gamificadas e uso simulações de phishing para medir e melhorar a reação das pessoas a uma isca. Esta página é a versão inofensiva desse teste. A experiência em aculturamento também está nas minhas trilhas de capacitação, com certificado emitido.</li>
+        <li><b>Sempre atualizado.</b> Acompanho as tendências e as mudanças de mercado e de tecnologia, e me adapto à realidade de cada empresa.</li>
       </ul>
-      <svg class="vt-arte" viewBox="0 0 400 400" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="200" cy="200" r="190" stroke-opacity=".10"/><circle cx="200" cy="200" r="150" stroke-opacity=".14"/><circle cx="200" cy="200" r="110" stroke-opacity=".18" stroke-dasharray="4 8"/><circle cx="200" cy="200" r="70" stroke-opacity=".24"/><path d="M200 10v380M10 200h380M66 66l268 268M334 66 66 334" stroke-opacity=".06"/></g><g fill="currentColor"><circle cx="200" cy="50" r="4" fill-opacity=".7"/><circle cx="330" cy="225" r="3.5" fill-opacity=".55"/><circle cx="96" cy="296" r="3.5" fill-opacity=".55"/><circle cx="270" cy="139" r="3" fill-opacity=".45"/><circle cx="130" cy="160" r="3" fill-opacity=".45"/></g><g class="vt-mira-rota"><g class="vt-mira"><path class="vt-mira-cantos" d="M-18 -8V-18H-8M8 -18H18V-8M18 8V18H8M-8 18H-18V8"/><path class="vt-mira-cruz" d="M-26 0H-10M10 0H26M0 -26V-10M0 10V26"/><circle class="vt-mira-centro" r="3"/></g></g></svg>
-    </aside>
-    <div class="abre-lado">
-      <div class="capa">
-        <span class="retrato"><img src="foto.jpg" alt="Foto de Gustavo Roberto de Freitas" width="132" height="132" onerror="this.parentNode.classList.add('sem');this.remove()"><b aria-hidden="true">GF</b></span>
-        <div><span class="eyebrow">Olá! Obrigado por passar por aqui.</span>
-        <h1>Gustavo Roberto de Freitas</h1></div>
+    </div>
+
+    <div class="bloco">
+      <span class="eyebrow">Onde o regulador pede</span>
+      <div class="norma"><b>Continuidade de negócios:</b> Res. CMN nº 4.557/2017, art. 7º, IX, e art. 20 (análise de impacto, planos e testes periódicos).<br><a class="duvida" href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener" title="Não sabe o impacto disso na sua empresa? Meu módulo mostra quais controles devem existir e os impactos para o negócio. Fale comigo.">❔ Qual o impacto disso na sua empresa? Fale comigo</a></div>
+      <div class="norma"><b>Testes de continuidade com cenários de incidentes cibernéticos:</b> Res. CMN nº 4.893/2021, art. 3º, V, "a", e arts. 19 a 21; resultados no relatório anual (art. 8º, § 1º, IV, na redação da Res. CMN nº 5.274/2025).<br><a class="duvida" href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener" title="Não sabe o impacto disso na sua empresa? Meu módulo mostra quais controles devem existir e os impactos para o negócio. Fale comigo.">❔ Qual o impacto disso na sua empresa? Fale comigo</a></div>
+      <div class="norma"><b>Capacitação e avaliação das pessoas:</b> Res. CMN nº 4.893/2021, art. 3º, VI, "a" ("programas de capacitação e de avaliação periódica de pessoal"). A norma não cita phishing pelo nome; o teste é uma forma de fazer essa avaliação.<br><a class="duvida" href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener" title="Não sabe o impacto disso na sua empresa? Meu módulo mostra quais controles devem existir e os impactos para o negócio. Fale comigo.">❔ Qual o impacto disso na sua empresa? Fale comigo</a></div>
+    </div>
+
+    <p class="fecho-frase">Mudança feita, impacto mapeado, continuidade garantida.<br><span>É isso que eu levo para a sua empresa.</span></p>
+    <img class="figura" src="pilares.svg" alt="Os três pilares. Missão: Provérbios 21:5. Visão: Provérbios 22:3. Valores: Provérbios 22:29 (NVI)." width="1200" height="240" loading="lazy">
+    <div class="ir"><a class="btn" href="https://github.com/grdfreitas1991/Welcome-">Agora sim: abrir o portfólio<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+
+    <div class="quem">
+      <div class="fotos">
+        <a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener"><img src="foto.jpg" alt="Foto de Gustavo Roberto de Freitas" width="112" height="112" loading="lazy"></a>
+        <a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener"><img class="qr" src="linkedin-qr.svg" alt="QR Code para o LinkedIn" width="112" height="112" loading="lazy"></a>
       </div>
-      <p class="papel">Riscos · Controles Internos · Privacidade · IA aplicada</p>
-      <p class="bio">Lidero a 2ª linha de defesa de um banco, sou Encarregado de Dados (DPO) e faço duas coisas bem: <b>coloco áreas de riscos e controles de pé com um plano diretor</b> e <b>construo soluções de IA e automação</b> para sustentar esse plano.</p>
-      <div class="selos"><span>2ª linha de defesa</span><span>Encarregado de Dados (DPO)</span><span>Plano diretor</span><span>IA aplicada a GRC</span></div>
-      <div class="acoes">
-        <a class="btn" href="#plano"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>Ver o método</a><a class="btn ghost" href="#experiencia">Experimentar uma solução</a>
-      </div>
-      <a class="li-cartao" href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener">
-        <img src="linkedin-qr.svg" alt="QR Code para o LinkedIn" width="84" height="84">
-        <span><small>Aponte a câmera ou clique</small><b>Me encontre no LinkedIn</b><em>linkedin.com/in/gustavo-roberto-de-freitas</em></span>
-      </a>
-    </div>
-  </div>
-</div>
-
-<!-- ======== plano diretor: o ciclo atual aberto, os anteriores reservados ======== -->
-<section class="bloco" id="plano">
-  <div class="miolo">
-    <div class="cab">
-      <span class="eyebrow">Em destaque</span>
-      <h2>Plano Diretor de Riscos Operacionais e Controles Internos</h2>
-      <p>Um plano diretor responde a três perguntas que toda área de riscos e controles precisa responder à diretoria: <b>onde estamos, aonde queremos chegar e em que ordem vamos chegar lá.</b> Ele troca iniciativas soltas por um sistema integrado, com meta de maturidade por semestre.</p>
-    </div>
-
-    <div class="ciclos">
-      <div class="ciclos-tit"><b>Já passei por esse ciclo três vezes.</b> <span>O mais recente está aberto abaixo.</span></div>
-      <div class="ciclos-grade">
-        <article class="ciclo atual" aria-label="Ciclo atual">
-          <span class="ciclo-tag"><i></i>Hoje em condução</span>
-          <h3>Riscos Operacionais e Controles Internos</h3>
-          <p>De um banco. Diagnóstico, priorização, roteiro, kit de execução e reporte.</p>
-        </article>
-        <!-- enchimento: os ciclos anteriores aparecem só como texto ilustrativo -->
-        <button type="button" class="ciclo reservado" data-trava="Os ciclos anteriores, com o que funcionou e o que eu faria diferente, ficam para a nossa conversa.">
-          <span class="oculto" aria-hidden="true"><span class="ciclo-tag">Ciclo reservado</span><b class="h3">Texto ilustrativo reservado</b><span class="p">Texto ilustrativo reservado para a conversa, sem conteúdo real.</span></span>
-          <span class="trava-selo"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Ciclo anterior</span>
-        </button>
-        <button type="button" class="ciclo reservado" data-trava="Os ciclos anteriores, com o que funcionou e o que eu faria diferente, ficam para a nossa conversa.">
-          <span class="oculto" aria-hidden="true"><span class="ciclo-tag">Ciclo reservado</span><b class="h3">Texto ilustrativo reservado</b><span class="p">Texto ilustrativo reservado para a conversa, sem conteúdo real.</span></span>
-          <span class="trava-selo"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Ciclo anterior</span>
-        </button>
-      </div>
-    </div>
-
-    <div class="metodo">
-      <div class="card">
-        <h4>Como eu monto o plano</h4>
-        <div class="passo-abas" role="tablist" id="pd-abas"></div>
-        <div class="passo-corpo" id="pd-corpo" role="tabpanel" aria-live="polite"></div>
-      </div>
-      <div class="card figuras">
-        <div class="seg" role="tablist" id="pd-fig">
-          <button type="button" data-img="plano-diretor-radar.svg" class="on">Radar de maturidade</button>
-          <button type="button" data-img="plano-diretor-escada.svg">Escada</button>
-          <button type="button" data-img="plano-diretor-cobertura.svg">Cobertura</button>
-        </div>
-        <img id="pd-img" src="plano-diretor-radar.svg" alt="Ilustração conceitual do plano diretor" loading="lazy">
-      </div>
-    </div>
-
-    <div class="entregas">
-      <div><b>Confiança do regulador e da auditoria</b><span>Cada capacidade está ligada à norma que a exige.</span></div>
-      <div><b>Decisão baseada em risco</b><span>A diretoria vê onde está a maior lacuna antes de decidir o investimento.</span></div>
-      <div><b>Eficiência</b><span>Processos, riscos e controles passam a falar a mesma língua, com uma taxonomia única.</span></div>
-      <div><b>Resiliência</b><span>Continuidade e terceiros entram no mesmo plano, e não em projetos paralelos.</span></div>
-    </div>
-    <p class="nota-conf">O radar, a escada e o painel de cobertura são ilustrações conceituais; os valores do radar são fictícios. O diagnóstico, as notas e os documentos reais são confidenciais.</p>
-  </div>
-</section>
-
-<!-- ======== outras frentes ======== -->
-<section class="bloco" id="frentes">
-  <div class="miolo">
-    <div class="cab">
-      <span class="eyebrow">Outras frentes que estruturei</span>
-      <h2>Do técnico ao executivo</h2>
-    </div>
-    <div class="frentes">
-      <article class="card">
-        <h3>Programa de testes de intrusão</h3>
-        <p>Há três anos conduzo o programa de testes de intrusão independentes de um banco, na área de <b>Riscos Cibernéticos, uma célula dentro da Diretoria de Riscos</b>. Quem define e avalia o teste não é quem opera a tecnologia testada.</p>
-        <div class="anos">
-          <div class="ano atual"><small>Ciclo atual</small><b>Cinco esferas e dinâmicas</b><span>Do ambiente digital ao físico, incluindo as barreiras físicas e a prevenção a intrusos.</span></div>
-          <!-- enchimento -->
-          <button type="button" class="ano reservado" data-trava="Os ciclos anteriores do programa e como cada um evoluiu ficam para a nossa conversa."><span class="oculto" aria-hidden="true"><small>Ciclo reservado</small><b>Texto ilustrativo</b><span>Texto ilustrativo reservado, sem conteúdo real.</span></span><span class="trava-selo"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Ciclo anterior</span></button>
-          <button type="button" class="ano reservado" data-trava="Os ciclos anteriores do programa e como cada um evoluiu ficam para a nossa conversa."><span class="oculto" aria-hidden="true"><small>Ciclo reservado</small><b>Texto ilustrativo</b><span>Texto ilustrativo reservado, sem conteúdo real.</span></span><span class="trava-selo"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Ciclo anterior</span></button>
-        </div>
-        <ol class="trilha">
-          <li><b>Estratégia</b><span>Objetivos do programa a partir dos riscos do negócio e das exigências regulatórias.</span></li>
-          <li><b>Escopo</b><span>Desenho das cinco esferas, entre elas redes e segmentação, sistemas internos, perfil de terceiros e a dinâmica física.</span></li>
-          <li><b>Organização</b><span>Seleção das consultorias, regras de engajamento, janelas de teste e alinhamento com as áreas.</span></li>
-          <li><b>Avaliação</b><span>Leitura crítica dos relatórios e tradução de cada achado técnico em risco e em controle.</span></li>
-          <li><b>Direcionamento</b><span>Priorização das correções, responsáveis, prazos e reteste.</span></li>
-          <li><b>Reporte executivo</b><span>Resultados apresentados ao Comitê de Riscos e à Diretoria Executiva.</span></li>
-        </ol>
-        <p class="regs"><b>Reguladores e referências:</b> Banco Central (segurança cibernética), OWASP, MITRE ATT&amp;CK, CIS Controls, NIST e ISO 27001.</p>
-      </article>
-      <article class="card">
-        <h3>Sistema de gestão de continuidade de negócios</h3>
-        <p>Criei o sistema de gestão de continuidade de negócios: o conjunto de método, instrumentos e rotina que mantém o plano de continuidade vivo, testado e com evidência.</p>
-        <ul class="blocos4">
-          <li><b>Análise de impacto (BIA)</b><span>Base relacional que liga processos, sistemas e fornecedores.</span></li>
-          <li><b>Estratégia e planos</b><span>Prioridades e tempos de recuperação definidos a partir do impacto.</span></li>
-          <li><b>Testes com evidência</b><span>Roteiro e registro padronizados para testes de mesa e virada de recuperação de desastres.</span></li>
-          <li><b>Governança</b><span>Papéis, calendário de revisão e reporte, para não depender de uma pessoa.</span></li>
-        </ul>
-        <p class="regs"><b>Reguladores e referências:</b> Banco Central e Conselho Monetário Nacional (continuidade de negócios), ISO 22301.</p>
-      </article>
-    </div>
-    <p class="nota-conf">Por confidencialidade, esta página não traz resultados, achados, nomes de fornecedores nem dados de nenhuma instituição.</p>
-  </div>
-</section>
-
-<!-- ======== experiência: uma tela, até onde o acesso de demonstração vai ======== -->
-<section class="bloco" id="experiencia">
-  <div class="miolo">
-    <div class="cab">
-      <span class="eyebrow">Experimente</span>
-      <h2>Hub de Riscos: veja a análise começar</h2>
-      <p>Acesso de demonstração. Escolha um risco no mapa e peça a análise. O que vem depois fica reservado para uma conversa.</p>
-    </div>
-    <div class="exp">
-      <div class="narr">
-        <ol class="passos" id="passos">
-          <li data-alvo="#kpis" data-passo="0"><b>Visão única</b><span>Riscos e controles em um só lugar, no lugar de planilhas espalhadas.</span></li>
-          <li data-alvo="#mapa" data-passo="1"><b>Escolha um risco no mapa</b><span>Clique em uma célula do mapa de calor.</span></li>
-          <li data-alvo="#bt-analisar" data-passo="2"><b>Peça a análise</b><span>A IA apoia a análise. Quem decide são as pessoas.</span></li>
-          <li data-alvo="#analise" data-passo="3" class="trava"><b>Análise completa</b><span>Disponível na demonstração guiada.</span></li>
-          <li data-alvo="#param" data-passo="4" class="trava"><b>Parametrizável pela empresa</b><span>O Hub se ajusta à realidade de cada empresa.</span></li>
-        </ol>
-        <div class="medidor"><b id="med-txt">Acesso de demonstração: 1 de 7 soluções</b><div class="barra"><i id="med" style="width:14%"></i></div></div>
-      </div>
-
-      <div class="app" id="app">
-        <div class="janela"><i></i><i></i><i></i><span>hub de riscos · mapa de riscos</span><em>dados fictícios</em></div>
-        <nav class="lado" id="lado" aria-label="Soluções"></nav>
-        <div class="corpo">
-          <div class="corpo-topo"><h3>Mapa de riscos</h3><span class="pill ia">IA de apoio</span></div>
-          <div class="kpis" id="kpis">
-            <div><small>Riscos mapeados</small><b data-conta="64">0</b></div>
-            <div><small>Acima do apetite</small><b class="cr" data-conta="19">0</b></div>
-            <div><small>Controles testados</small><b class="ok" data-conta="87" data-suf="%">0</b></div>
-            <div><small>Planos em dia</small><b data-conta="92" data-suf="%">0</b></div>
-          </div>
-          <div class="duas">
-            <div class="card">
-              <h4>Mapa de calor</h4>
-              <div class="mapa" id="mapa"></div>
-            </div>
-            <div class="card">
-              <h4 id="lista-tit">Riscos da célula</h4>
-              <div class="lista" id="lista"><p class="dica-vazia">Clique em uma célula do mapa para ver os riscos.</p></div>
-            </div>
-          </div>
-
-          <div class="card det" id="det" hidden>
-            <div class="det-cab"><h4 id="det-nome"></h4><span class="pill" id="det-nivel"></span>
-              <button class="btn" type="button" id="bt-analisar" style="margin-left:auto"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M6 18l2-2M16 8l2-2"/></svg>Analisar com IA</button></div>
-            <div class="campos" id="det-campos"></div>
-            <div class="analise" id="analise" hidden>
-              <div class="etapas" id="etapas"></div>
-              <div class="texto-ia" id="texto-ia"></div>
-              <!-- enchimento: o texto abaixo é de mentira, só para existir algo atrás do borrão -->
-              <div class="reserva" id="reserva" hidden>
-              <div class="oculto" aria-hidden="true">
-                <p>Texto ilustrativo reservado para a demonstração guiada, sem relação com o conteúdo real do produto. Texto ilustrativo reservado para a demonstração guiada.</p>
-                <div class="ln"><span>Item reservado</span><span>Item reservado</span><span>Item reservado</span></div>
-                <p>Texto ilustrativo reservado para a demonstração guiada, sem relação com o conteúdo real do produto. Texto ilustrativo reservado.</p>
-                <div class="ln"><span>Item reservado</span><span>Item reservado</span></div>
-                <p>Texto ilustrativo reservado para a demonstração guiada, sem relação com o conteúdo real do produto.</p>
-                <div class="ln"><span>Item reservado</span><span>Item reservado</span><span>Item reservado</span></div>
-              </div>
-              <div class="cadeado" id="cadeado">
-                <div class="convite">
-                  <div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
-                  <h4>A parte boa começa aqui</h4>
-                  <p>A análise completa, as recomendações e o caminho até a decisão ficam na demonstração guiada. Vamos conversar?</p>
-                  <div class="acoes"><a class="btn" data-contato href="#contato">Quero ver completo</a></div>
-                </div>
-              </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="card det" id="param">
-            <h4>Parâmetros da empresa <span class="pill">Parametrizável</span></h4>
-            <div class="borra">
-              <!-- enchimento: nenhum parâmetro real está neste código -->
-              <div class="param oculto" aria-hidden="true">
-                <div><small>Parâmetro reservado</small><b>Valor 00</b><div class="barra"><i style="width:40%"></i></div></div>
-                <div><small>Parâmetro reservado</small><b>Valor 00</b><div class="barra"><i style="width:70%"></i></div></div>
-                <div><small>Parâmetro reservado</small><b>Valor 00</b><div class="barra"><i style="width:55%"></i></div></div>
-                <div><small>Parâmetro reservado</small><b>Valor 00</b><div class="barra"><i style="width:25%"></i></div></div>
-              </div>
-              <div class="borra-selo"><span><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Ajustado à realidade de cada empresa</span></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ======== soluções: o mesmo conteúdo do README ======== -->
-<section class="bloco" id="solucoes">
-  <div class="miolo">
-    <div class="cab">
-      <span class="eyebrow">Visão geral</span>
-      <h2>Soluções de GRC com IA e automação</h2>
-      <p>Sete soluções que desenvolvi de forma independente. Várias cobrem frentes que um plano diretor exige: mapeamento de riscos, continuidade, acessos e contratos. Todas seguem o mesmo padrão de construção: segurança desde o desenho, privacidade por padrão e uso de IA com governança. O código não é público, e as imagens são ilustrações conceituais com dados fictícios. <b>Os protótipos estão prontos:</b> em qualquer solução, você pode agendar uma apresentação.</p>
-    </div>
-    <div class="sol">
-      <article><span class="para">Riscos, Controles Internos, Auditoria</span><h3>Hub de Riscos</h3><p>Plataforma de gestão de riscos, normas e controles, com apoio de IA na análise.</p>
-        <ul><li>Uma visão única dos riscos e dos controles, no lugar de planilhas espalhadas.</li><li>Menos tempo para preparar comitês, auditorias e respostas a reguladores.</li><li>Decisão mais rápida sobre onde agir primeiro.</li></ul>
-        <img src="telas/hub-de-riscos.svg" alt="Hub de Riscos: mapa de calor de riscos com painel de indicadores" loading="lazy">
-        <p class="regs"><b>Ajuda a atender:</b> BACEN e CMN (gestão de riscos e controles internos), SUSEP, SOX, LGPD, ISO 31000 e COSO.</p><div class="agenda"><span class="pronto"><i></i>Protótipo pronto</span><a class="btn" href="mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20Hub%20de%20Riscos"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Agendar apresentação</a></div></article>
-      <article><span class="para">Segurança da Informação, TI, Auditoria</span><h3>IAM Hub</h3><p>Gestão de identidades e acessos, integrada ao Hub de Riscos.</p>
-        <ul><li>Enxerga quem acessa o quê e onde há conflito de funções.</li><li>Reduz o esforço das revisões periódicas de acesso.</li><li>Entrega evidência pronta para auditoria.</li></ul>
-        <img src="telas/iam-hub.svg" alt="IAM Hub: matriz de segregação de funções com os conflitos destacados" loading="lazy">
-        <p class="regs"><b>Ajuda a atender:</b> SOX (controles gerais de TI), BACEN (segurança cibernética), LGPD, ISO 27001 e PCI DSS.</p><div class="agenda"><span class="pronto"><i></i>Protótipo pronto</span><a class="btn" href="mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20IAM%20Hub"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Agendar apresentação</a></div></article>
-      <article><span class="para">Compliance, PLD/FT</span><h3>Hub de PLD</h3><p>Apoio às rotinas de prevenção à lavagem de dinheiro e ao financiamento do terrorismo.</p>
-        <ul><li>Organiza a análise de casos e dá prioridade pelo nível de risco.</li><li>Padroniza o registro das decisões.</li><li>Facilita a prestação de contas ao regulador.</li></ul>
-        <img src="telas/hub-de-pld.svg" alt="Hub de PLD: painel de alertas com a fila de casos por nível de risco" loading="lazy">
-        <p class="regs"><b>Ajuda a atender:</b> Lei 9.613, BACEN, COAF, CVM e SUSEP.</p><div class="agenda"><span class="pronto"><i></i>Protótipo pronto</span><a class="btn" href="mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20Hub%20de%20PLD"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Agendar apresentação</a></div></article>
-      <article><span class="para">Continuidade, Riscos, TI</span><h3>Solução de GCN</h3><p>Gestão de continuidade de negócios, da análise de impacto ao teste.</p>
-        <ul><li>Mostra quais processos dependem de quais sistemas e fornecedores.</li><li>Torna o plano de continuidade simples de manter e de testar.</li><li>Guarda a evidência de cada teste.</li></ul>
-        <img src="telas/gcn.svg" alt="Solução de GCN: mapa de dependências entre processos e sistemas" loading="lazy">
-        <p class="regs"><b>Ajuda a atender:</b> BACEN e CMN (continuidade de negócios), B3, SUSEP e ISO 22301.</p><div class="agenda"><span class="pronto"><i></i>Protótipo pronto</span><a class="btn" href="mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20Solu%C3%A7%C3%A3o%20de%20GCN"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Agendar apresentação</a></div></article>
-      <article><span class="para">Jurídico, Compras, Terceiros</span><h3>Pacta CLM</h3><p>Gestão do ciclo de vida de contratos, integrada aos demais hubs.</p>
-        <ul><li>Controla prazos, renovações e obrigações de cada contrato.</li><li>Liga o contrato ao risco do fornecedor.</li><li>Evita vencimentos e cláusulas esquecidas.</li></ul>
-        <img src="telas/pacta-clm.svg" alt="Pacta CLM: linha do tempo de contratos com vencimentos e nível de risco" loading="lazy">
-        <p class="regs"><b>Ajuda a atender:</b> BACEN (contratação de serviços relevantes e de nuvem), LGPD (operadores de dados) e SOX.</p><div class="agenda"><span class="pronto"><i></i>Protótipo pronto</span><a class="btn" href="mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20Pacta%20CLM"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Agendar apresentação</a></div></article>
-      <article><span class="para">Segurança ofensiva (laboratório)</span><h3>OffSec Copilot</h3><p>Projeto de laboratório: agente de apoio a testes de intrusão, usado apenas em ambiente próprio e com escopo autorizado.</p>
-        <ul><li>Traduz achados técnicos em linguagem de risco e de controle.</li><li>Mostra o risco antes e depois das correções.</li></ul>
-        <img src="telas/offsec-copilot.svg" alt="OffSec Copilot: matriz de risco inerente e residual" loading="lazy">
-        <p class="regs"><b>Referências:</b> OWASP, MITRE ATT&amp;CK, CIS Controls, NIST e ISO 27001.</p><div class="agenda"><span class="pronto"><i></i>Protótipo pronto</span><a class="btn" href="mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20OffSec%20Copilot"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Agendar apresentação</a></div></article>
-      <article><span class="para">Times e profissionais</span><h3>Trilhas de capacitação</h3><p>Cursos práticos emitidos pela Seconscientizar: Claude do zero, Automação do zero e Python do zero.</p>
-        <ul><li>Leva pessoas do zero ao uso prático de IA e automação.</li><li>Conteúdo baseado nas trilhas das certificações oficiais do mercado.</li></ul>
-        <img src="telas/trilhas.svg" alt="Trilhas de capacitação: página de uma trilha com o progresso do aluno" loading="lazy"><div class="agenda"><span class="pronto"><i></i>Protótipo pronto</span><a class="btn" href="mailto:grdfreit@gmail.com?subject=Agendar%20apresenta%C3%A7%C3%A3o%20do%20prot%C3%B3tipo%3A%20Trilhas%20de%20capacita%C3%A7%C3%A3o"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Agendar apresentação</a></div></article>
-    </div>
-  </div>
-</section>
-
-<section class="bloco" id="destaques">
-  <div class="miolo dest">
-    <div>
-      <div class="cab"><span class="eyebrow">No que eu me destaco</span><h2>Ficha de atributos</h2><p>Autoavaliação, de 0 a 10.</p></div>
-      <div class="card"><img src="radar.svg" alt="Ficha de atributos: IA 8, Riscos 9, Controles 9, Conformidade 10, Frameworks 9, Privacidade 9, Continuidade 8, Segurança 8, Liderança 8" loading="lazy"></div>
-    </div>
-    <div>
-      <div class="cab"><span class="eyebrow">Como eu construo</span><h2>O mesmo padrão em todas as soluções</h2></div>
-      <ul class="constroi">
-        <li><svg viewBox="0 0 24 24"><path d="M12 3 20 6v6c0 4.6-3.3 7.9-8 9-4.7-1.1-8-4.4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><span>Segurança desde o desenho, com referência em OWASP.</span></li>
-        <li><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Privacidade por padrão, em linha com a LGPD.</span></li>
-        <li><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.2"/><path d="M5.5 20c.8-3.6 3.4-5.6 6.5-5.6s5.7 2 6.5 5.6"/></svg><span>IA com governança: nenhum dado sensível é enviado a modelos sem aprovação.</span></li>
-        <li><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="18" cy="16" r="3"/><path d="m20.2 18.2 1.8 1.8"/></svg><span>Segregação de funções e trilha de auditoria em todas as soluções.</span></li>
-      </ul>
+      <h3>Gustavo Roberto de Freitas</h3>
+      <p>Riscos · Controles Internos · Privacidade · IA aplicada</p>
+      <p><a href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener">Fale comigo no LinkedIn</a> · <a href="https://github.com/grdfreitas1991/Welcome-">Portfólio completo</a></p>
+      <p class="privado">Sem formulário, sem cookies, sem rastreamento.</p>
     </div>
   </div>
 </section>
 </main>
-
-<footer class="fecho" id="contato">
-  <div class="miolo">
-    <div>
-      <span class="eyebrow" style="color:#7FD3D9">Contato</span>
-      <h2>Quer montar um plano diretor ou conversar sobre alguma das soluções?</h2>
-      <p>Os detalhes que ficam reservados nesta página eu mostro em uma conversa.</p>
-    </div>
-    <div class="acoes">
-      <a class="btn" href="mailto:grdfreit@gmail.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>grdfreit@gmail.com</a>
-      <a class="btn claro" href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="li-cartao escuro" href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener"><img src="linkedin-qr.svg" alt="QR Code para o LinkedIn" width="84" height="84"><span><small>Aponte a câmera</small><b>LinkedIn</b></span></a>
-    </div>
-    <p class="direitos">Todos os direitos reservados. Os nomes, as telas e as descrições desta página são de minha autoria. O código-fonte não está disponível e não pode ser reproduzido. As telas são ilustrações conceituais com dados fictícios, e o conteúdo borrado é texto ilustrativo.</p>
-  </div>
-</footer>
-
-<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-tit">
-  <div class="convite">
-    <button class="fechar" type="button" id="modal-fechar" aria-label="Fechar">×</button>
-    <div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
-    <h4 id="modal-tit">Liberar o acesso completo</h4>
-    <p id="modal-txt">Esta parte fica na demonstração guiada. Me chame e eu mostro a solução funcionando, do começo ao fim.</p>
-    <div class="acoes">
-      <a class="btn" href="mailto:grdfreit@gmail.com?subject=Demonstra%C3%A7%C3%A3o%20das%20solu%C3%A7%C3%B5es%20de%20GRC">Enviar e-mail</a>
-      <a class="btn claro" href="https://www.linkedin.com/in/gustavo-roberto-de-freitas-32772916a" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-  </div>
-</div>
-<div id="mira" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="flash" id="flash" aria-hidden="true"></div>
 
 <script>
 "use strict";
-const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
-const calmo=matchMedia("(prefers-reduced-motion: reduce)").matches;
-const dorme=ms=>new Promise(r=>setTimeout(r,calmo?Math.min(ms,40):ms));
-
-/* módulos: só o Hub de Riscos está liberado na demonstração */
-const MOD=[
-  ["Hub de Riscos",'<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 4v16M15 4v16"/>',1],
-  ["IAM Hub",'<circle cx="9" cy="8" r="3"/><path d="M3 20c.6-3.4 3-5 6-5s5.4 1.6 6 5"/><path d="M16 11h5M18.5 8.5v5"/>'],
-  ["Hub de PLD",'<path d="M4 7h16v10H4z"/><circle cx="12" cy="12" r="2.4"/><path d="M7 10v4M17 10v4"/>'],
-  ["Solução de GCN",'<rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/>'],
-  ["Pacta CLM",'<path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/>'],
-  ["OffSec Copilot",'<path d="M12 3 20 6v6c0 4.6-3.3 7.9-8 9-4.7-1.1-8-4.4-8-9V6z"/><path d="M9 12h6"/>'],
-  ["Trilhas de capacitação",'<path d="M3 8 12 4l9 4-9 4z"/><path d="M7 10v5c3 2 7 2 10 0v-5"/>']
-];
-$("#lado").innerHTML=MOD.map(([n,p,ok],k)=>`<button type="button" class="${ok?"on":"tr"}" data-mod="${k}" title="${n}${ok?"":" (acesso completo)"}" aria-label="${n}"><svg viewBox="0 0 24 24">${p}</svg></button>`).join("");
-$$("#lado button.tr").forEach(b=>b.onclick=()=>abrirModal(`O ${MOD[b.dataset.mod][0]} faz parte do acesso completo. Me chame e eu mostro a solução funcionando, do começo ao fim.`));
-
-/* mapa de calor com dados fictícios */
-const NIVEL=(i,p)=>{const s=i*p;return s>=15?4:s>=9?3:s>=4?2:1};
-const NOME_N=["","Baixo","Médio","Alto","Crítico"],PILL_N=["","ok","at","at","cr"];
-const RISCOS={"5-5":[["R-014","Indisponibilidade de canal digital"],["R-022","Falha em fornecedor crítico"]],"5-4":[["R-031","Fraude em abertura de conta"]],"4-5":[["R-009","Vazamento de dados pessoais"],["R-040","Erro em cálculo regulatório"]],"4-4":[["R-017","Acesso indevido a sistemas"]],"3-4":[["R-026","Atraso em reporte ao regulador"]],"4-3":[["R-012","Falha em conciliação"]],"3-3":[["R-033","Cadastro desatualizado"]],"2-3":[["R-045","Documentação de processo incompleta"]],"3-2":[["R-051","Contrato sem cláusula de privacidade"]],"2-2":[["R-058","Treinamento obrigatório pendente"]],"1-2":[["R-062","Revisão de política fora do prazo"]],"2-1":[["R-066","Inventário de ativos desatualizado"]]};
-let celSel=null,riscoSel=null;
-(function(){const m=$("#mapa");let h='<span class="eixo ey">Impacto</span>';
-  for(let i=5;i>=1;i--)for(let p=1;p<=5;p++){const k=`${i}-${p}`,n=RISCOS[k]?.length||0;
-    h+=`<button type="button" class="cel n${NIVEL(i,p)} ${n?"":"vazia"}" data-k="${k}" ${n?"":"tabindex=-1 aria-hidden=true"} aria-label="Impacto ${i}, probabilidade ${p}: ${n} riscos">${n||""}</button>`}
-  m.innerHTML=h+'<span class="eixo ex">Probabilidade</span>';
-  $$(".cel:not(.vazia)",m).forEach(b=>b.onclick=()=>escolherCel(b));})();
-function escolherCel(b){
-  $$(".cel.sel").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");celSel=b.dataset.k;
-  const [i,p]=celSel.split("-").map(Number),n=NIVEL(i,p);
-  $("#lista-tit").textContent=`Riscos da célula · impacto ${i}, probabilidade ${p}`;
-  $("#lista").innerHTML=RISCOS[celSel].map(([c,t],k)=>`<button type="button" class="risco" data-r="${k}"><code>${c}</code><b>${t}</b><span class="pill ${PILL_N[n]}">${NOME_N[n]}</span></button>`).join("");
-  $$("#lista .risco").forEach(r=>r.onclick=()=>escolherRisco(r));
-  marcar(1,true);escolherRisco($("#lista .risco"));
-}
-function escolherRisco(r){
-  $$(".risco.sel").forEach(x=>x.classList.remove("sel"));r.classList.add("sel");
-  const [i,p]=celSel.split("-").map(Number),n=NIVEL(i,p),[c,t]=RISCOS[celSel][r.dataset.r];
-  riscoSel={c,t,n,i,p};
-  $("#det").hidden=false;$("#det-nome").textContent=`${c} · ${t}`;
-  const dn=$("#det-nivel");dn.className="pill "+PILL_N[n];dn.textContent="Risco "+NOME_N[n].toLowerCase();
-  $("#det-campos").innerHTML=`<div><small>Impacto × probabilidade</small><b>${i} × ${p}</b></div><div><small>Dono do risco</small><b>Área de negócio</b></div><div><small>Controles ligados</small><b>${2+((i+p)%3)}</b></div>`;
-  $("#analise").hidden=true;$("#bt-analisar").disabled=false;
-  marcar(2);
-}
-
-/* a análise começa, mostra o suficiente e para no convite */
-const ETAPAS=["Lendo o contexto do risco","Cruzando com os controles ligados","Medindo a exposição","Montando a recomendação"];
-$("#bt-analisar").onclick=async()=>{
-  const bt=$("#bt-analisar");bt.disabled=true;
-  const a=$("#analise"),et=$("#etapas"),tx=$("#texto-ia"),oc=$("#reserva"),cd=$("#cadeado");
-  a.hidden=false;oc.hidden=true;cd.classList.remove("on");tx.innerHTML="";
-  et.innerHTML=ETAPAS.map(e=>`<div><i></i>${e}</div>`).join("");
-  a.scrollIntoView({behavior:calmo?"auto":"smooth",block:"center"});
-  const ds=$$("div",et);
-  for(const d of ds){d.classList.add("on");await dorme(650);d.classList.remove("on");d.classList.add("ok")}
-  const frase=`O risco ${riscoSel.c} está acima do apetite definido e tem dois pontos de atenção nos controles ligados. A recomendação priorizada é `;
-  tx.innerHTML='<span></span><i class="cursor"></i>';const s=$("span",tx);
-  for(let k=0;k<=frase.length;k+=calmo?frase.length:2){s.textContent=frase.slice(0,k);await dorme(22)}
-  await dorme(300);$(".cursor",tx)?.remove();oc.hidden=false;await dorme(80);cd.classList.add("on");oc.scrollIntoView({behavior:calmo?"auto":"smooth",block:"center"});
-  bt.innerHTML='<svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Análise iniciada';marcar(3);
-};
-
-/* passos, mira e medidor */
-const mira=$("#mira");let alvo=null;
-function posMira(){if(!alvo){mira.classList.remove("on");return}
-  const r=alvo.getBoundingClientRect();if(r.width<2||r.bottom<70||r.top>innerHeight-20){mira.classList.remove("on");return}
-  Object.assign(mira.style,{left:r.left-6+"px",top:r.top-6+"px",width:r.width+12+"px",height:r.height+12+"px"});mira.classList.add("on")}
-addEventListener("scroll",posMira,{passive:true});addEventListener("resize",posMira);
-function marcar(k,silencio){
-  $$("#passos li").forEach((li,j)=>{li.classList.toggle("on",j===k);if(j<k&&!li.classList.contains("trava"))li.classList.add("feito")});
-  const li=$$("#passos li")[k];alvo=li&&$(li.dataset.alvo);if(alvo&&alvo.closest("[hidden]"))alvo=null;posMira();
-}
-$$("#passos li").forEach((li,k)=>{li.onmouseenter=()=>{const a=$(li.dataset.alvo);if(a&&!a.closest("[hidden]")){alvo=a;posMira()}};
-  li.onclick=()=>{if(li.classList.contains("trava"))return abrirModal();const a=$(li.dataset.alvo);if(a&&!a.closest("[hidden]"))a.scrollIntoView({behavior:calmo?"auto":"smooth",block:"center"});marcar(k)}});
-
-/* números que sobem quando a tela aparece */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);
-  $$("[data-conta]",e.target).forEach(async b=>{const f=+b.dataset.conta,suf=b.dataset.suf||"";for(let k=0;k<=20;k++){b.textContent=Math.round(f*k/20)+suf;await dorme(30)}});
-  setTimeout(()=>marcar(0),calmo?0:400);
-}),{threshold:.35});
-io.observe($("#app"));
-
-/* plano diretor: os cinco passos do método */
-const PASSOS=[
-  ["Diagnóstico","Avalio a área em 9 pilares, desdobrados em cerca de 40 capacidades. Cada uma recebe maturidade atual, alvo e criticidade.","Um retrato granular, que o próprio time preenche e reconhece"],
-  ["Priorização","Calculo a prioridade pelo tamanho da lacuna e pela criticidade, e marco o que é exigência de norma.","A fila do que fazer primeiro, com justificativa"],
-  ["Roteiro","Distribuo as capacidades em semestres, na ordem das dependências: a fundação vem antes da automação.","Um cronograma com degraus de maturidade por semestre"],
-  ["Kit de execução","Escrevo o guia de como atingir cada degrau, com modelos de documentos, papéis e governança.","O time sabe o que entregar sem depender de mim"],
-  ["Reporte","Levo ao comitê o radar com ponto de partida, situação atual e alvo.","A diretoria acompanha a evolução em uma só imagem"]
-];
-$("#pd-abas").innerHTML=PASSOS.map((p,k)=>`<button type="button" role="tab" aria-selected="${k===0}" data-k="${k}">${k+1}. ${p[0]}</button>`).join("");
-function passo(k){
-  $$("#pd-abas button").forEach(b=>b.setAttribute("aria-selected",+b.dataset.k===k));
-  const c=$("#pd-corpo");c.classList.remove("troca");void c.offsetWidth;c.classList.add("troca");
-  c.innerHTML=`<div><small>O que eu faço</small>${PASSOS[k][1]}</div><div class="sai"><small>O que sai</small>${PASSOS[k][2]}</div><div class="passo-prog" aria-hidden="true"><i style="width:${(k+1)/PASSOS.length*100}%"></i></div>`;
-}
-let pdAuto=null,pdK=0;
-$$("#pd-abas button").forEach(b=>b.onclick=()=>{clearInterval(pdAuto);pdK=+b.dataset.k;passo(pdK)});
-passo(0);
-if(!calmo){const ob=new IntersectionObserver(es=>{if(es[0].isIntersecting){ob.disconnect();pdAuto=setInterval(()=>{pdK=(pdK+1)%PASSOS.length;passo(pdK)},4200)}},{threshold:.5});ob.observe($("#pd-abas"))}
-$$("#pd-fig button").forEach(b=>b.onclick=()=>{$$("#pd-fig button").forEach(x=>x.classList.toggle("on",x===b));$("#pd-img").src=b.dataset.img});
-$$("[data-trava]").forEach(b=>b.onclick=()=>abrirModal(b.dataset.trava));
-
-/* convite */
-function abrirModal(t){$("#modal-txt").textContent=t||"Esta parte fica na demonstração guiada. Me chame e eu mostro a solução funcionando, do começo ao fim.";$("#modal").hidden=false;$("#modal-fechar").focus()}
-function fecharModal(){$("#modal").hidden=true}
-$("#modal-fechar").onclick=fecharModal;$("#modal").onclick=e=>{if(e.target.id==="modal")fecharModal()};
-addEventListener("keydown",e=>{if(e.key==="Escape")fecharModal()});
-$$("[data-contato]").forEach(a=>{if(a.closest(".topo"))return;a.onclick=e=>{e.preventDefault();abrirModal()}});
+(function(){
+  var calmo=matchMedia("(prefers-reduced-motion: reduce)").matches,feito=false,b=document.body;
+  function revelar(){b.classList.add("aberto");var r=document.getElementById("presente");r.setAttribute("tabindex","-1");r.focus({preventScroll:true});r.scrollIntoView({behavior:calmo?"auto":"smooth"})}
+  function abrir(){
+    if(feito)return;feito=true;
+    if(calmo){revelar();return}
+    b.classList.add("abrindo");
+    setTimeout(function(){document.getElementById("flash").classList.add("vai")},900);
+    setTimeout(revelar,1180);
+  }
+  document.getElementById("abrir").addEventListener("click",abrir);
+  document.getElementById("caixa").addEventListener("click",abrir);
+  if(location.hash==="#presente"){b.classList.add("aberto")}
+})();
 </script>
 </body>
 </html>
